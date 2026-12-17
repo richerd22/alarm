@@ -1,0 +1,52 @@
+[
+ {
+  "q": "Why is the UK emergency number 999?",
+  "a": "After a 1935 fire in London killed five women, a committee looked for one easy-to-remember number that could be called free from phone boxes. It considered 707 and 333, but the equipment of the day could not handle them, so 999 was chosen as the most practical. The service opened on June 30, 1937.",
+  "section": "numbers"
+ },
+ {
+  "q": "Who made the first 911 call?",
+  "a": "Alabama House Speaker Rankin Fite made a ceremonial call from Haleyville, Alabama, on February 16, 1968, and Congressman Tom Bevill answered.",
+  "section": "numbers"
+ },
+ {
+  "q": "Why was 911 chosen?",
+  "a": "9-1-1 is short, easy to remember and quick to dial, and it had never been assigned as an office code, area code or service code. AT&T designated it in 1968.",
+  "section": "numbers"
+ },
+ {
+  "q": "Why does New Zealand use 111?",
+  "a": "New Zealand dials were numbered in the reverse order to British ones, so dialing 111 sent the same pulses as 999. It began as a trial in Masterton and Carterton in September 1958.",
+  "section": "numbers"
+ },
+ {
+  "q": "Does 112 work outside Europe?",
+  "a": "Mobile phone standards treat 112 and 911 as emergency numbers on every handset, and countries such as Australia route 112 from mobiles to their own service. Whether a call from a phone without a SIM is accepted depends on national rules.",
+  "section": "numbers"
+ },
+ {
+  "q": "How do emergency services know where a mobile caller is?",
+  "a": "Networks pass on cell-site information, and most smartphones now also send their own GNSS and Wi-Fi location during an emergency call through Advanced Mobile Location or Android's Emergency Location Service.",
+  "section": "numbers"
+ },
+ {
+  "q": "Can you text 911?",
+  "a": "Only where the local 911 center accepts texts; elsewhere carriers send a bounce-back message telling you to call. The FCC says a voice call is still the most reliable way to reach 911.",
+  "section": "numbers"
+ },
+ {
+  "q": "Why did my phone sound an alarm with everyone else's?",
+  "a": "Government alerts are usually sent by cell broadcast, one message from each tower to every compatible phone in range, so all nearby phones get it at the same moment.",
+  "section": "phones"
+ },
+ {
+  "q": "Can I turn off emergency alerts?",
+  "a": "It depends on the country. US users cannot block National Alerts, UK users can turn off severe and extreme alerts, and Canada's regulator says opting out is not possible.",
+  "section": "phones"
+ },
+ {
+  "q": "What was the Presidential Alert?",
+  "a": "It was the header on the first nationwide Wireless Emergency Alert test, sent to US phones on October 3, 2018.",
+  "section": "phones"
+ }
+]

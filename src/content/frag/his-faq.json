@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What was the first fire alarm telegraph?",
+  "a": "Boston's, which went into service at noon on April 28, 1852, with street boxes wired to a central office. The first alarm came in at 8:25 p.m. the next day, from Box 7 at the Cooper Street Church.",
+  "section": "history"
+ },
+ {
+  "q": "Who invented the fire alarm box?",
+  "a": "Dr. William F. Channing designed Boston's fire alarm telegraph and Moses G. Farmer helped build it. They patented it together in 1857.",
+  "section": "history"
+ },
+ {
+  "q": "What does a three-alarm fire mean?",
+  "a": "Each alarm adds another full first-alarm package of engines, trucks and crews. What that means in numbers depends on the department: in 2006 an FDNY third alarm meant 33 units and 138 firefighters.",
+  "section": "basics"
+ },
+ {
+  "q": "What is a still alarm?",
+  "a": "A single-unit response to a small problem such as an electrical short, a fence fire or wires down.",
+  "section": "basics"
+ },
+ {
+  "q": "Why don't fire alarm box numbers have zeros?",
+  "a": "Box numbers were rung out on gongs in firehouses, and a zero could not be signaled that way.",
+  "section": "basics"
+ },
+ {
+  "q": "Why was 999 created?",
+  "a": "After a November 1935 fire at 27 Wimpole Street in London killed five women and a neighbor reported delays reaching the exchange, an inquiry led to 999, launched in London on June 30, 1937.",
+  "section": "history"
+ },
+ {
+  "q": "Where does the word alarm come from?",
+  "a": "Probably from the Italian all'arme, \"to arms!\", by way of French; the editors of a major Italian etymological dictionary doubt the Italian route.",
+  "section": "basics"
+ },
+ {
+  "q": "Do fire departments respond to every automatic fire alarm?",
+  "a": "Not everywhere. Since October 29, 2024, London Fire Brigade skips most daytime automatic alarms in non-residential buildings unless someone reports a fire, but always attends homes and other places where people sleep.",
+  "section": "basics"
+ }
+]

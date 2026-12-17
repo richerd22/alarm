@@ -1,0 +1,122 @@
+[
+ {
+  "term": "999",
+  "definition": "The UK's emergency number, introduced in London on June 30, 1937; 112 reaches the same service.",
+  "section": "numbers",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/the-999-service-is-80-years-old-today-2042177"
+ },
+ {
+  "term": "911",
+  "definition": "The US and Canadian emergency number, first dialed in Haleyville, Alabama, on February 16, 1968.",
+  "section": "numbers",
+  "source_url": "https://nleomf.org/history-blotter-first-9-1-1-call-is-placed-on-feb-16-1968/"
+ },
+ {
+  "term": "112",
+  "definition": "The single European emergency number since 1991, free across the EU and the only national number in eight member states.",
+  "section": "numbers",
+  "source_url": "https://digital-strategy.ec.europa.eu/en/policies/112"
+ },
+ {
+  "term": "PSAP",
+  "definition": "Public safety answering point: the center that answers 911 calls; a primary PSAP receives calls directly, a secondary one only by transfer.",
+  "section": "numbers",
+  "source_url": "https://www.911.gov/assets/2021-911-Profile-Database-Report_FINAL.pdf"
+ },
+ {
+  "term": "Emergency Call Person",
+  "definition": "Australia's term for the operator that answers 000 and 112 first and transfers the call; Telstra has held the role since 1961.",
+  "section": "numbers",
+  "source_url": "https://www.telstra.com.au/exchange/how-triple-zero-works--the-ecosystem-behind-a-call-for-help--"
+ },
+ {
+  "term": "Enhanced 911 (E911)",
+  "definition": "911 service that routes a call automatically to the right PSAP and shows the call taker a callback number and address.",
+  "section": "numbers",
+  "source_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-04-55/html/GAOREPORTS-GAO-04-55.htm"
+ },
+ {
+  "term": "Advanced Mobile Location (AML)",
+  "definition": "A protocol in which a smartphone sends its own GNSS and Wi-Fi location to emergency services by SMS or HTTPS during an emergency call.",
+  "section": "numbers",
+  "source_url": "https://eena.org/advanced-mobile-location/"
+ },
+ {
+  "term": "Dispatchable location",
+  "definition": "A validated street address plus details such as suite or apartment number, delivered to the PSAP with a 911 call.",
+  "section": "numbers",
+  "source_url": "https://www.911.gov/issues/legislation-and-policy/kari-s-law-and-ray-baum-s-act"
+ },
+ {
+  "term": "Kari's Law",
+  "definition": "US rule, effective February 16, 2020, that multi-line phone systems must allow direct dialing of 911 without a prefix and notify a central point.",
+  "section": "numbers",
+  "source_url": "https://www.911.gov/issues/legislation-and-policy/kari-s-law-and-ray-baum-s-act"
+ },
+ {
+  "term": "eCall",
+  "definition": "A system in new EU cars that dials 112 automatically after a serious crash and sends the vehicle's location.",
+  "section": "numbers",
+  "source_url": "https://digital-strategy.ec.europa.eu/en/policies/112"
+ },
+ {
+  "term": "Bounce-back message",
+  "definition": "An automatic reply US carriers must send when someone texts 911 where text-to-911 is not available.",
+  "section": "numbers",
+  "source_url": "https://www.fcc.gov/consumers/guides/what-you-need-know-about-text-911"
+ },
+ {
+  "term": "988",
+  "definition": "The US number for the 988 Suicide and Crisis Lifeline, live nationwide from July 16, 2022.",
+  "section": "numbers",
+  "source_url": "https://www.fcc.gov/988-suicide-and-crisis-lifeline"
+ },
+ {
+  "term": "Cell broadcast",
+  "definition": "A way of sending one message per cell tower to every phone attached to it, without tracking individual phones.",
+  "section": "phones",
+  "source_url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2019/12/BoR_%2819%29_255_BEREC_Guidelines_on_PWS_publish.pdf"
+ },
+ {
+  "term": "Location-based SMS",
+  "definition": "Ordinary text messages sent one by one to each phone the network places in an area.",
+  "section": "phones",
+  "source_url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2019/12/BoR_%2819%29_255_BEREC_Guidelines_on_PWS_publish.pdf"
+ },
+ {
+  "term": "Wireless Emergency Alerts (WEA)",
+  "definition": "The US system of geographically targeted, text-like alerts sent from cell towers, operational since 2012.",
+  "section": "phones",
+  "source_url": "https://www.fcc.gov/sites/default/files/Wireless_Emergency_Alerts_wea.pdf"
+ },
+ {
+  "term": "National Alert",
+  "definition": "The top WEA class, issued by the President or the FEMA Administrator, which cannot be blocked; earlier called Presidential Alert.",
+  "section": "phones",
+  "source_url": "https://www.fcc.gov/sites/default/files/Wireless_Emergency_Alerts_wea.pdf"
+ },
+ {
+  "term": "EU-Alert",
+  "definition": "The generic European name for public warnings by cell broadcast, renamed per country, such as NL-Alert or UK-Alert.",
+  "section": "phones",
+  "source_url": "https://www.etsi.org/deliver/etsi_ts/102900_102999/102900/01.03.01_60/ts_102900v010301p.pdf"
+ },
+ {
+  "term": "AMBER Alert",
+  "definition": "An urgent bulletin about an abducted child; AMBER stands for America's Missing: Broadcast Emergency Response.",
+  "section": "phones",
+  "source_url": "https://amberalert.ojp.gov/about/faqs"
+ },
+ {
+  "term": "Earthquake Early Warning",
+  "definition": "Japan's warning, public since October 1, 2007, issued from the first detected P-wave before strong shaking arrives.",
+  "section": "phones",
+  "source_url": "https://www.jma.go.jp/jma/en/Activities/eew.html"
+ },
+ {
+  "term": "Area Mail",
+  "definition": "NTT Docomo's broadcast alert service for phones, carrying earthquake warnings from December 10, 2007.",
+  "section": "phones",
+  "source_url": "https://www.docomo.ne.jp/info/news_release/page/071126_00.html"
+ }
+]

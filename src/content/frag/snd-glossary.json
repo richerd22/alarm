@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Electro-mechanical siren",
+  "definition": "A siren that makes sound by spinning a motor-driven rotor inside a ported stator, chopping a stream of air into pulses; the chopping rate sets the pitch.",
+  "section": "sirens",
+  "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/2001-130%20Electro-Mechanical%20Siren%20Manual%20%7C%20255369.pdf"
+ },
+ {
+  "term": "Electronic siren",
+  "definition": "A siren that uses amplifiers and loudspeakers instead of a rotor; it can play many tones and, on many models, voice messages.",
+  "section": "sirens",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1950.pdf"
+ },
+ {
+  "term": "Wail",
+  "definition": "A siren tone that sweeps up and down in pitch; on the Federal Signal 2001-130 it runs from 470 to 790 Hz over 10 seconds.",
+  "section": "sirens",
+  "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/2001-130%20Electro-Mechanical%20Siren%20Manual%20%7C%20255369.pdf"
+ },
+ {
+  "term": "Alert signal",
+  "definition": "In the US civil defense code, a three-to-five-minute steady siren tone meaning turn on radio or TV for emergency information.",
+  "section": "sirens",
+  "source_url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open"
+ },
+ {
+  "term": "Attack warning signal",
+  "definition": "In the US civil defense code, a three-to-five-minute wavering siren tone, or short horn blasts, meaning an actual attack has been detected.",
+  "section": "sirens",
+  "source_url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open"
+ },
+ {
+  "term": "Growl test",
+  "definition": "A siren check so short that the siren never reaches significant volume, but long enough for officials to confirm it works; FEMA's 1980 guide accepted it.",
+  "section": "sirens",
+  "source_url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open"
+ },
+ {
+  "term": "Selective sounding",
+  "definition": "Setting off only the sirens inside a warned area instead of every siren in a county.",
+  "section": "sirens",
+  "source_url": "https://sedgwickcounty.org/emergency-management/history/outdoor-warning-siren-history"
+ },
+ {
+  "term": "Warntag",
+  "definition": "Germany's national warning day, held on the second Thursday in September, when the federal warning system sends a test alert to every channel.",
+  "section": "sirens",
+  "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/bundesweiter-warntag-2383690"
+ },
+ {
+  "term": "Hesa Fredrik",
+  "definition": "Sweden's outdoor warning signal, nicknamed 'Hoarse Fredrik' after a remark at its first test in 1931; tested four times a year.",
+  "section": "sirens",
+  "source_url": "https://www.mynewsdesk.com/se/mcf/pressreleases/varningssystemet-hesa-fredrik-fyller-90-aar-3125593"
+ },
+ {
+  "term": "Water alarm (Wasseralarm)",
+  "definition": "Switzerland's dam-failure siren signal: 12 low continuous tones of 20 seconds with 10-second gaps, meaning leave the area immediately.",
+  "section": "sirens",
+  "source_url": "https://www.babs.admin.ch/en/siren-test"
+ },
+ {
+  "term": "CONELRAD",
+  "definition": "The US emergency radio plan from 1951 to 1963 that silenced normal stations in an attack and used 640 and 1240 kHz for civil defense news.",
+  "section": "broadcast",
+  "source_url": "https://www.smithsonianmag.com/air-space-magazine/stay-tuned-129674970/"
+ },
+ {
+  "term": "CD mark",
+  "definition": "A small triangle printed on US radio dials at the CONELRAD frequencies; required on radios sold until 1963.",
+  "section": "broadcast",
+  "source_url": "https://www.smithsonianmag.com/air-space-magazine/stay-tuned-129674970/"
+ },
+ {
+  "term": "Emergency Broadcast System (EBS)",
+  "definition": "The US emergency broadcast network from 1963, relayed station to station and announced by a two-tone attention signal; replaced by the Emergency Alert System.",
+  "section": "broadcast",
+  "source_url": "https://nuke.fas.org/guide/usa/c3i/ebs.htm"
+ },
+ {
+  "term": "Emergency Alert System (EAS)",
+  "definition": "The US system that replaced EBS under a 1994 FCC rule; it uses digital header codes that receiving equipment reads, followed by an attention signal and the message.",
+  "section": "broadcast",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-1994-12-28/html/94-31317.htm"
+ },
+ {
+  "term": "Attention signal",
+  "definition": "Two tones, 853 Hz and 960 Hz, sounded together for 8 to 25 seconds in an EAS alert, carried over from EBS.",
+  "section": "broadcast",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-1994-12-28/html/94-31317.htm"
+ },
+ {
+  "term": "Primary Entry Point (PEP) station",
+  "definition": "One of FEMA's 77 designated broadcast stations that receive national alerts first and can reach 90 percent of the US population.",
+  "section": "broadcast",
+  "source_url": "https://www.fema.gov/sites/default/files/documents/fema_ipaws_national_test.pdf"
+ },
+ {
+  "term": "IPAWS",
+  "definition": "FEMA's Integrated Public Alert and Warning System, through which authorized officials typically create EAS and phone alerts.",
+  "section": "broadcast",
+  "source_url": "https://www.fcc.gov/emergency-alert-system"
+ },
+ {
+  "term": "MoWaS",
+  "definition": "Germany's Modular Warning System, built since 2001 on the satellite warning system SatWaS, which relays official warnings to broadcasters and other warning channels.",
+  "section": "broadcast",
+  "source_url": "https://www.bundestag.de/resource/blob/855876/WD-10-045-21-pdf.pdf"
+ },
+ {
+  "term": "J-Alert",
+  "definition": "Japan's national instant alert system, running since February 2007, which automatically sets off municipal outdoor loudspeakers and other channels.",
+  "section": "broadcast",
+  "source_url": "https://www.fdma.go.jp/publication/hakusho/r7/chapter3/section1/69260.html"
+ },
+ {
+  "term": "SEWS",
+  "definition": "Australia's Standard Emergency Warning Signal, up to 10 seconds of the cyclone warning sound played before an official emergency warning.",
+  "section": "broadcast",
+  "source_url": "https://www.police.vic.gov.au/sites/default/files/2019-01/2016_SEWS-Guidelines.pdf"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "date": "1927-10-01",
+  "label": "Tokyo's fire number becomes 119",
+  "detail": "After 112 drew too many misdials, Tokyo switched its fire number to 119.",
+  "source_url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_68.html",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1948-10-01",
+  "label": "110 starts in Japan",
+  "detail": "Police number 110 launched in eight major Japanese cities; a single national number followed in 1954.",
+  "source_url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/pipo/webpb/koban_qa.html",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1958-09",
+  "label": "111 trial in New Zealand",
+  "detail": "New Zealand's 111 began as a trial in Masterton and Carterton.",
+  "source_url": "https://www.police.govt.nz/news/release/60-years-111",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1991",
+  "label": "112 becomes Europe's number",
+  "detail": "112 was adopted as the single European emergency number.",
+  "source_url": "https://digital-strategy.ec.europa.eu/en/policies/112",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996",
+  "label": "AMBER Alert begins",
+  "detail": "Dallas-Fort Worth broadcasters and police started the first child-abduction alert program.",
+  "source_url": "https://amberalert.ojp.gov/about/faqs",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2006-10-13",
+  "label": "WARN Act signed",
+  "detail": "The Warning, Alert and Response Network Act set up the US mobile alert system.",
+  "source_url": "https://www.federalregister.gov/documents/2008/01/03/E7-24876/commercial-mobile-alert-system",
+  "era": "2000-now"
+ },
+ {
+  "date": "2007-10-01",
+  "label": "Japan's earthquake warning goes public",
+  "detail": "The Japan Meteorological Agency began public Earthquake Early Warnings through TV and radio.",
+  "source_url": "https://www.jma.go.jp/jma/en/Activities/eew.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-10-03",
+  "label": "First nationwide WEA test",
+  "detail": "US phones displayed a test under the header Presidential Alert.",
+  "source_url": "https://fletc.gov/press-release/2018/10/02/nationwide-wireless-emergency-alert-test",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-05-04",
+  "label": "ShakeAlert covers the West Coast",
+  "detail": "Public ShakeAlert earthquake warnings reached Washington, after California in 2019 and Oregon in March 2021.",
+  "source_url": "https://www.usgs.gov/news/entire-us-west-coast-now-has-access-shakealert-earthquake-early-warning",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-12-08",
+  "label": "Germany tests cell broadcast",
+  "detail": "Germany sent its first cell broadcast test alert to all phones on Nationwide Alert Day.",
+  "source_url": "https://www.bmi.bund.de/SharedDocs/pressemitteilungen/EN/2022/07/nationwide-alert-day.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-04-23",
+  "label": "UK national alert test",
+  "detail": "Phones across the UK sounded a siren for up to 10 seconds in the first national test.",
+  "source_url": "https://www.gov.uk/government/news/one-week-to-go-until-uk-emergency-alerts-test",
+  "era": "2000-now"
+ }
+]

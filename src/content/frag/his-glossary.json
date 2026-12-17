@@ -1,0 +1,116 @@
+[
+ {
+  "term": "alarm",
+  "definition": "A warning signal, the device that makes it, or the call for help itself. The word likely comes from the Italian all'arme, \"to arms!\"",
+  "section": "basics",
+  "source_url": "https://www.merriam-webster.com/dictionary/alarm"
+ },
+ {
+  "term": "tocsin",
+  "definition": "An alarm bell or the ringing of one; for a long time, church bells rung to alert villagers to important events, attacks among them.",
+  "section": "basics",
+  "source_url": "https://www.merriam-webster.com/dictionary/tocsin"
+ },
+ {
+  "term": "curfew",
+  "definition": "From Anglo-French coverfeu, cover-fire: an evening bell that told households to cover their hearth fires for the night.",
+  "section": "history",
+  "source_url": "https://www.merriam-webster.com/dictionary/curfew"
+ },
+ {
+  "term": "rattle watch",
+  "definition": "New Amsterdam's night patrol, begun in 1658 with eight men who carried wooden rattles to sound the alarm.",
+  "section": "history",
+  "source_url": "https://www.nycfiremuseum.org/the-colonial-period"
+ },
+ {
+  "term": "running call",
+  "definition": "In London before 1880, the only way to summon the brigade: running to a fire station or street station.",
+  "section": "history",
+  "source_url": "https://www.london-fire.gov.uk/museum/london-fire-brigade-history-and-stories/equipment-and-uniforms/communications-in-london-fire-brigade/"
+ },
+ {
+  "term": "fire alarm telegraph",
+  "definition": "A city network of street signal boxes wired to a central office, which relays alarms to fire stations and public bells. Boston's, from 1852, is counted as the first.",
+  "section": "history",
+  "source_url": "https://ethw.org/Milestones:Electric_Fire_Alarm_System,_1852"
+ },
+ {
+  "term": "signal box",
+  "definition": "The street box of a fire alarm telegraph. In Boston's 1852 design, turning its weighted crank six times sent a code naming the district and station.",
+  "section": "history",
+  "source_url": "https://bostonfirehistory.org/wp-content/uploads/sites/51/2019/12/onthemunicipaltelegraph-1852.pdf"
+ },
+ {
+  "term": "striking machine",
+  "definition": "An electromagnetic device at an alarm bell that struck the district number on command from the central office.",
+  "section": "history",
+  "source_url": "https://bostonfirehistory.org/wp-content/uploads/sites/51/2019/12/onthemunicipaltelegraph-1852.pdf"
+ },
+ {
+  "term": "box number",
+  "definition": "The number that identifies a street alarm box. Box numbers never contain a zero, because a zero could not be rung on a gong.",
+  "section": "basics",
+  "source_url": "https://www.ffam.org/early-american-fire-alarm-systems/"
+ },
+ {
+  "term": "first alarm",
+  "definition": "The set amount of equipment and staff sent to a normal-size fire; in San Diego, four engines, one truck and two battalion chiefs for a house fire.",
+  "section": "basics",
+  "source_url": "https://www.sandiego.gov/fire/about/fireterms"
+ },
+ {
+  "term": "second alarm",
+  "definition": "A call for another complement of first-alarm units on top of the initial response; third and higher alarms add more.",
+  "section": "basics",
+  "source_url": "https://www.sandiego.gov/fire/about/fireterms"
+ },
+ {
+  "term": "still alarm",
+  "definition": "A single-unit response to a small call such as an electrical short, a fence fire or wires down.",
+  "section": "basics",
+  "source_url": "https://www.sandiego.gov/fire/about/fireterms"
+ },
+ {
+  "term": "all-hands",
+  "definition": "FDNY's level just below a second alarm, with 12 units in 2006 figures; the department does not use a \"one-alarm\" label.",
+  "section": "basics",
+  "source_url": "https://www.slate.com/articles/news_and_politics/explainer/2006/05/how_big_is_a_10alarm_fire.html"
+ },
+ {
+  "term": "public emergency alarm reporting system",
+  "definition": "NFPA 72's term for municipal alarm networks of boxes and processing equipment on wired or wireless networks.",
+  "section": "basics",
+  "source_url": "https://www.securitysales.com/columns/psa-public-emergency-alarm-systems/"
+ },
+ {
+  "term": "master box",
+  "definition": "A public alarm box installed inside a building, often in the lobby.",
+  "section": "basics",
+  "source_url": "https://www.securitysales.com/columns/psa-public-emergency-alarm-systems/"
+ },
+ {
+  "term": "verified response",
+  "definition": "A policy requiring alarm companies to confirm a burglar alarm is real before police are sent; holdup, duress and panic alarms are exempt.",
+  "section": "basics",
+  "source_url": "https://popcenter.asu.edu/problems/false_alarms/4"
+ },
+ {
+  "term": "alerting authority",
+  "definition": "A jurisdiction with the designated authority to alert and warn the public, such as a state or county emergency agency.",
+  "section": "basics",
+  "source_url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/faqs"
+ },
+ {
+  "term": "hi-no-mi yagura",
+  "definition": "Edo-period timber fire watchtowers about 9 meters high; tradition holds that Edo had one about every 10 blocks.",
+  "section": "history",
+  "source_url": "https://projects.mcah.columbia.edu/jaanus/node/4095"
+ },
+ {
+  "term": "Osborne Firefinder",
+  "definition": "A lookout's sighting table, designed in 1911, with a map under glass ringed by 360 degrees for taking a bearing on smoke.",
+  "section": "history",
+  "source_url": "https://www.historylink.org/file/23254"
+ }
+]

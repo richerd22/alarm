@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1915",
+  "label": "Federal Electric buys siren patents",
+  "detail": "The Chicago company that became Federal Signal acquires patents for an electrically operated siren.",
+  "source_url": "https://www.fedsig.com/our-history/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1931",
+  "label": "Hesa Fredrik is first tested",
+  "detail": "Sweden's warning signal is tested and gets its nickname, 'Hoarse Fredrik.'",
+  "source_url": "https://www.mynewsdesk.com/se/mcf/pressreleases/varningssystemet-hesa-fredrik-fyller-90-aar-3125593",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1951-12-10",
+  "label": "CONELRAD goes live",
+  "detail": "US civil defense radio plan begins on 640 and 1240 kHz.",
+  "source_url": "https://www.smithsonianmag.com/air-space-magazine/stay-tuned-129674970/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1958-06-11",
+  "label": "Wichita sounds sirens for a tornado",
+  "detail": "Civil defense sirens in Sedgwick County, Kansas, are used for a real tornado for the first time.",
+  "source_url": "https://sedgwickcounty.org/emergency-management/history/outdoor-warning-siren-history",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1963",
+  "label": "Emergency Broadcast System replaces CONELRAD",
+  "detail": "The new system lets the president address the nation through relayed broadcasts.",
+  "source_url": "https://nuke.fas.org/guide/usa/c3i/ebs.htm",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1971-02-20",
+  "label": "EBS false alarm",
+  "detail": "A wrong tape sends about 2,500 US stations a national emergency message instead of a test.",
+  "source_url": "https://digital.bentley.umich.edu/midaily/mdp.39015071754415/363",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1985-09-01",
+  "label": "Japan's EWBS begins",
+  "detail": "Coded broadcast signals start switching on standby radios and TVs for earthquake and tsunami warnings.",
+  "source_url": "https://ethw.org/Milestones:Emergency_Warning_Code_Signal_Broadcasting_System,_1985",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1992-12-01",
+  "label": "UK closes its air raid siren network",
+  "detail": "A Home Office minister tells Parliament the obsolete national siren network will close as soon as possible.",
+  "source_url": "https://api.parliament.uk/historic-hansard/written-answers/1992/dec/01/sea-defence",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1994-11-10",
+  "label": "FCC adopts the Emergency Alert System",
+  "detail": "The rule replaces EBS with digital header codes and keeps the two-tone attention signal.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-1994-12-28/html/94-31317.htm",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2011-11-09",
+  "label": "First nationwide EAS test",
+  "detail": "FEMA's first national test reaches 83 percent of broadcasters but suffers audio problems.",
+  "source_url": "https://www.tvtechnology.com/opinions/fcc-releases-report-on-2011-nationwide-eas-test",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-01-20",
+  "label": "FCC fines Viacom and ESPN over EAS tones",
+  "detail": "A movie commercial with actual EAS codes draws fines of $1,120,000 and $280,000.",
+  "source_url": "https://transition.fcc.gov/bureaus/eb/News_Releases/DOC-331545A1.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-09-10",
+  "label": "Germany's first Warntag",
+  "detail": "Warning apps arrive a good half hour late and many places have no sirens left.",
+  "source_url": "https://www.aerzteblatt.de/news/panne-am-bundesweiten-warntag-app-alarm-stark-verzoegert-1c94e8c5-c81d-4627-8823-5c758a180fd9",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-06-01",
+  "label": "Dutch sirens set to go silent",
+  "detail": "The cabinet plans to switch off 4,278 siren poles on January 1, 2028; safety regions object.",
+  "source_url": "https://nos.nl/l/2616732",
+  "era": "2000-now"
+ }
+]

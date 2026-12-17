@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Unwanted fire alarm signal (UFAS)",
+  "definition": "Scottish fire service term for an automatic fire alarm that brings no fire; often caused by cooking fumes, dust or a lack of maintenance.",
+  "section": "false",
+  "source_url": "https://www.firescotland.gov.uk/news/more-than-30-000-incidents-involving-unwanted-fire-alarm-signals-were-attended-by-firefighters-across-scotland-last-year-the-equivalent-of-around-80-a-day"
+ },
+ {
+  "term": "False alarm due to apparatus",
+  "definition": "An English fire statistics category for false alarms set off by a detector, panel or system rather than by a person; 70 percent of England's fire false alarms in the year ending March 2025.",
+  "section": "false",
+  "source_url": "https://www.gov.uk/government/statistics/fire-and-rescue-incident-statistics-year-ending-march-2025/fire-and-rescue-incident-statistics-year-ending-march-2025"
+ },
+ {
+  "term": "Call challenging",
+  "definition": "Questioning the caller or alarm company before sending crews to an automatic alarm; used by 41 of England's 42 fire services in 2018.",
+  "section": "false",
+  "source_url": "https://www.gov.uk/government/publications/trends-in-fire-false-alarms-and-fire-false-alarm-policies/trends-in-fire-false-alarms-and-fire-false-alarm-policies"
+ },
+ {
+  "term": "Verified response",
+  "definition": "A policy under which police respond to a burglar alarm only after the alarm company confirms a crime on site or by video.",
+  "section": "false",
+  "source_url": "https://popcenter.asu.edu/sites/default/files/problems/PDFs/false_alarms_2nded.pdf"
+ },
+ {
+  "term": "Alert fatigue",
+  "definition": "The concern that frequent or irrelevant alerts lead people to ignore them or opt out.",
+  "section": "false",
+  "source_url": "https://docs.fcc.gov/public/attachments/FCC-23-30A1.pdf"
+ },
+ {
+  "term": "Take Action alert",
+  "definition": "The more severe of the two warning levels in Google's Android Earthquake Alerts, above Be Aware alerts.",
+  "section": "false",
+  "source_url": "https://www.euronews.com/2025/07/28/google-admits-earthquake-alert-system-failed-to-warn-most-users-before-2023-turkey-quake"
+ },
+ {
+  "term": "Next Generation 911 (NG911)",
+  "definition": "A digital, IP-based 911 system designed to carry voice, photos, videos and text to call centers.",
+  "section": "next",
+  "source_url": "https://www.911.gov/issues/ng911"
+ },
+ {
+  "term": "PSAP",
+  "definition": "Public safety answering point - the center that answers emergency calls.",
+  "section": "next",
+  "source_url": "https://www.federalregister.gov/documents/2024/09/24/2024-18603/facilitating-implementation-of-next-generation-911-services-ng911-location-based-routing-for"
+ },
+ {
+  "term": "SIP",
+  "definition": "Session Initiation Protocol, the internet calling format the FCC requires carriers to use when delivering 911 traffic to NG911 systems.",
+  "section": "next",
+  "source_url": "https://www.federalregister.gov/documents/2024/09/24/2024-18603/facilitating-implementation-of-next-generation-911-services-ng911-location-based-routing-for"
+ },
+ {
+  "term": "NG112",
+  "definition": "Europe's IP-based emergency calling architecture, able to receive voice, location, real-time text, photos and video.",
+  "section": "next",
+  "source_url": "https://eena.org/our-work/eena-special-focus/next-generation-112/"
+ },
+ {
+  "term": "ESInet",
+  "definition": "Emergency services IP network - the dedicated IP networks to be deployed for emergency centers under NG112.",
+  "section": "next",
+  "source_url": "https://eena.org/our-work/eena-special-focus/next-generation-112/"
+ },
+ {
+  "term": "Real Time Text (RTT)",
+  "definition": "Text sent as it is typed; EU member states must offer it for emergency calls by June 28, 2027.",
+  "section": "next",
+  "source_url": "https://eena.org/knowledge-hub/knowledge-hub-dr-2023-444-info-hub/"
+ },
+ {
+  "term": "PSTN switch-off",
+  "definition": "The retirement of the old copper public telephone network; BT plans to finish by January 31, 2027.",
+  "section": "next",
+  "source_url": "https://ofcom.org.uk/phones-telecoms-and-internet/advice-for-consumers/future-of-landline-calls"
+ },
+ {
+  "term": "DACT",
+  "definition": "Digital alarm communicator transmitter - the dialer that sends a building fire alarm's signal to a monitoring center over phone lines.",
+  "section": "next",
+  "source_url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/fire-alarm-transmission-signals"
+ },
+ {
+  "term": "Emergency SOS via satellite",
+  "definition": "A phone feature that sends a short emergency message by satellite when no cell or Wi-Fi signal is available.",
+  "section": "next",
+  "source_url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/"
+ },
+ {
+  "term": "Common Alerting Protocol (CAP)",
+  "definition": "The standard data format FEMA uses to share public alerts with apps, websites and other services.",
+  "section": "next",
+  "source_url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/technology-developers/all-hazards-information-feed"
+ },
+ {
+  "term": "Warntag",
+  "definition": "Germany's national warning day, held on the second Thursday of September each year.",
+  "section": "next",
+  "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/bundesweiter-warntag-2383690"
+ }
+]

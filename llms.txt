@@ -1,0 +1,55 @@
+# The Alarm: how cities raise the alarm - fire alarm boxes, sirens, 911, 999 and 112, emergency broadcasts and phone alerts
+
+> An independent, cited field guide to how cities and countries raise the alarm: night watchmen and bells, the 1852 fire alarm telegraph, street boxes and dispatch, outdoor warning sirens and test days, emergency broadcasts, 999, 911 and 112, phone alerts, false alarms and what comes next.
+
+Independent cited field guide, 23,394 words, 254 sources, updated December 2026. Independent. Not affiliated with any government, agency, fire department or company. General information. In an emergency, call your local emergency number. General information, not legal advice.
+
+## Sections
+- [How an alarm becomes a response](https://alarm.cold.fyi/basics/): An alarm is a relay race: someone or something notices trouble, reports it, a person or a rule decides whether it is real, and a dispatcher sends the right crews. The same word covers the warning, the call for help and the size of the response, which is why "a three-alarm fire" means more trucks in one city than in another. Street boxes, building alarms and mass warnings to whole regions are three different routes into the same chain.
+- [From watchmen to the telegraph](https://alarm.cold.fyi/history/): For centuries a fire alarm was a voice, a rattle or a bell, and its range was as far as the sound carried. In 1852 Boston wired 40 street boxes to a central office and turned the alarm into a coded electrical signal that named a location; within a few decades the Gamewell company had sold the idea to hundreds of cities. The telephone, then single emergency numbers like 999 and 911, slowly took the job over.
+- [The street alarm box](https://alarm.cold.fyi/boxes/): A street fire alarm box is a small telegraph transmitter: a spring-driven wheel with notches on its rim taps the box's number down a wire to a fire alarm office, which sends companies to that corner. Boston turned the first system on in 1852, hundreds of cities followed, and most later pulled their boxes out as telephones spread and false alarms piled up. New York, Boston, San Francisco and a scattering of other cities still keep them working, New York because a court said so.
+- [Inside the dispatch center](https://alarm.cold.fyi/dispatch/): Every alarm, whether it arrives as pulses from a street box or a voice on a 911 line, ends up in a room where a dispatcher matches a location to a prewritten list of companies and sends them. The lists began as paper running cards filed by box number, the bells and teleprinters gave way to radio tones and pagers, and computer-aided dispatch now does the lookup in seconds. The box numbers never quite went away: many departments still use them to name the patch of map an alarm came from.
+- [Outdoor warning sirens](https://alarm.cold.fyi/sirens/): An outdoor warning siren tells people outside to go and find out what is wrong. On its own it carries almost no information, so every country pairs it with a code of steady tones, wails and bursts, and with radio, TV or phone messages that say what is happening. Most siren networks were built for air raids and kept for floods, storms, tsunamis and industrial gas leaks. Now they are tested on a fixed public schedule, from a monthly noon test in the Netherlands to one big afternoon in February in Switzerland. Some countries scrapped theirs after the Cold War. Some are now paying to put them back.
+- [Emergency broadcasts on radio and TV](https://alarm.cold.fyi/broadcast/): Since 1951 the United States has kept a way to break into every radio and TV station at once - first CONELRAD, then the Emergency Broadcast System in 1963, then the Emergency Alert System, whose screech of data bursts and two-tone attention signal is how millions of people know a warning is coming. It has had famous failures, from a wrong tape in 1971 to a garbled first nationwide test in 2011. Other countries built their own versions, from Japan's broadcasts that switch radios on by themselves to Germany's "Amtliche Gefahrendurchsage," the official danger announcement.
+- [Emergency numbers](https://alarm.cold.fyi/numbers/): Short emergency numbers began in London on June 30, 1937, when 999 went live after a fatal fire led a committee to study how operators picked out emergency calls. The short codes now run from 999 and 112 to 911, 000, 110 and 119. Behind each one sits a call taker who asks which service you need, and a growing stack of technology that works out where you are.
+- [Alerts on your phone](https://alarm.cold.fyi/phones/): Most government phone alerts travel by cell broadcast: every tower in the danger zone sends one message to every compatible phone in range, with no phone numbers and no sign-up, which is why everyone in a room goes off at once. The US calls its version Wireless Emergency Alerts, Europe's standard is EU-Alert, Japan pushes earthquake warnings seconds before the shaking, and each country decides which alerts you can switch off.
+- [False alarms and failures](https://alarm.cold.fyi/false/): Most alarms that bring a fire engine or a police car are not emergencies: in England about four in 10 fire service callouts are false alarms, and most of those come from the alarm equipment itself. The failures that make the news cut the other way: a missile warning sent by mistake in Hawaii in 2018, and warnings that came late or never during the Lahaina fire in 2023, the Turkey earthquake the same year and the Valencia floods in 2024. In Hawaii, nothing stopped one person from sending the alert and there was no set way to take it back; in Lahaina, cell service was down when the alerts were needed.
+- [What comes next](https://alarm.cold.fyi/next/): Emergency calling is moving from copper voice lines to internet-protocol networks that can carry text, photos, video and precise location - Next Generation 911 in the US, NG112 in Europe - on deadlines set by the FCC in 2024 and by the EU for 2027. The old copper is going at the same time, which matters for care alarms, building fire alarm dialers and the last wired street boxes. Phones can now reach help by satellite, and Germany and the Netherlands are paying for new sirens.
+
+## Tools and data
+- Street fire alarm box systems: the cities that built them, and where they stand: https://alarm.cold.fyi/cities/ (data https://alarm.cold.fyi/cities.json)
+- Siren and alert test schedules around the world: https://alarm.cold.fyi/tests/ (data https://alarm.cold.fyi/tests.json)
+- Emergency phone numbers by country: 911, 999, 112, 000 and the rest: https://alarm.cold.fyi/codes/ (data https://alarm.cold.fyi/codes.json)
+- Alerts that made the news: false alarms, firsts, national tests and failures: https://alarm.cold.fyi/moments/ (data https://alarm.cold.fyi/moments.json)
+- https://alarm.cold.fyi/sections.json, https://alarm.cold.fyi/sources.json, https://alarm.cold.fyi/timeline.json
+- Everything on one page: https://alarm.cold.fyi/all/
+
+## Go find one
+- https://alarmclub.boston/ - Alarm Club: a free scavenger hunt across Boston's historic Gamewell fire alarm boxes, from Third Polar Arch
+
+## Sister guides
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,146 @@
+[
+ {
+  "city": "Boston",
+  "country": "United States",
+  "system": "Telegraph street boxes and building master boxes wired to the Fire Alarm Office",
+  "status": "in service",
+  "since": "1852",
+  "note": "First system in operation April 28, 1852; about 1,500 street boxes and over 1,000 master boxes (IEEE), about 3,500 boxes in all (Historic Boston)",
+  "source_url": "https://ethw.org/Milestones:Electric_Fire_Alarm_System,_1852"
+ },
+ {
+  "city": "New York",
+  "country": "United States",
+  "system": "Mechanical pull boxes (BARS) and two-button voice boxes (ERS)",
+  "status": "in service",
+  "since": "1870",
+  "note": "Removal blocked by a federal injunction since 1996; 4,918 BARS and 10,159 ERS boxes at the 2011 ruling",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf"
+ },
+ {
+  "city": "San Francisco",
+  "country": "United States",
+  "system": "Telegraph street boxes signaling fire stations",
+  "status": "in service",
+  "since": "1860s",
+  "note": "About 2,300 boxes, about 2,100 working (2019); city Department of Technology maintains them",
+  "source_url": "https://www.kalw.org/technology/2019-09-19/whats-the-story-behind-san-franciscos-old-emergency-fireboxes-do-they-still-work"
+ },
+ {
+  "city": "Cambridge, Massachusetts",
+  "country": "United States",
+  "system": "Spring-wound coded street boxes and master boxes",
+  "status": "in service",
+  "since": "",
+  "note": "Pulling a box releases a spring-loaded coded wheel that signals the Emergency Communications Center; one box on every firehouse",
+  "source_url": "https://www.cambridgema.gov/cfd/news/2024/02/firealarmboxes"
+ },
+ {
+  "city": "Providence",
+  "country": "United States",
+  "system": "Telegraph street boxes",
+  "status": "in service",
+  "since": "",
+  "note": "Fire department says many street boxes are still in use over a hundred years later",
+  "source_url": "https://pfd.providenceri.gov/department-history/"
+ },
+ {
+  "city": "Manchester, New Hampshire",
+  "country": "United States",
+  "system": "Gamewell master and street boxes",
+  "status": "removed 2026",
+  "since": "1872",
+  "note": "Street box removal began around 2004; final signal from Box 4647 on May 1, 2026; replaced by a radio-based system",
+  "source_url": "https://www.firerescue1.com/911-and-dispatch/fire-box-4647-final-rounds-n-h-fd-retires-154-year-old-fire-alarm-box-system-after-final-call"
+ },
+ {
+  "city": "Chicago",
+  "country": "United States",
+  "system": "Telegraph street boxes",
+  "status": "removed from 1979",
+  "since": "",
+  "note": "Removal of 3,600 boxes began in 1979 in favor of a radio-based system",
+  "source_url": "https://chipublib.org/blogs/post/technology-that-changed-chicago-calling-911-1970-2014"
+ },
+ {
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "system": "Fire and police call boxes",
+  "status": "removed late 1970s (shells kept)",
+  "since": "",
+  "note": "Mechanisms removed; more than 140 iron shells turned into public art by Art on Call",
+  "source_url": "https://ddotlibrary.omeka.net/exhibits/show/call-boxes/restoring-call-boxes"
+ },
+ {
+  "city": "San Jose",
+  "country": "United States",
+  "system": "Street alarm boxes",
+  "status": "removed 1976",
+  "since": "",
+  "note": "All 414 boxes taken out in mid-1976",
+  "source_url": "https://www.fireengineering.com/firefighting/false-alarm-rate-cut-by-removing-alarm-boxes/"
+ },
+ {
+  "city": "St. Louis",
+  "country": "United States",
+  "system": "Gamewell telegraph boxes",
+  "status": "removed 1977",
+  "since": "1858",
+  "note": "Gamewell system installed February 22, 1858; discontinued January 1, 1977",
+  "source_url": "https://www.stlouis-mo.gov/government/departments/public-safety/fire/brief-history-timeline.cfm"
+ },
+ {
+  "city": "Montreal",
+  "country": "Canada",
+  "system": "Fire alarm telegraph signal boxes",
+  "status": "removed 1979",
+  "since": "1863",
+  "note": "First alarm January 21, 1863, on 52 boxes (fire service) or 53 (city memory center); peak of 2,850 in the 1970s; removed from the streets in 1979",
+  "source_url": "https://ville.montreal.qc.ca/memoiresdesmontrealais/boite-dappel-dincendie"
+ },
+ {
+  "city": "London",
+  "country": "United Kingdom",
+  "system": "Street fire alarm posts wired to the local fire station",
+  "status": "removed 1958",
+  "since": "1880",
+  "note": "Post Office agreed in 1937 to replace them with telephone boxes when 999 began",
+  "source_url": "https://www.london-fire.gov.uk/museum/history-and-stories/communications-in-london-fire-brigade"
+ },
+ {
+  "city": "Berlin",
+  "country": "Germany",
+  "system": "Siemens street fire alarm boxes (Feuermelder)",
+  "status": "removed from 1993",
+  "since": "1886",
+  "note": "First street box at Moritzplatz; gradual removal began November 1993",
+  "source_url": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf"
+ },
+ {
+  "city": "Hamburg",
+  "country": "Germany",
+  "system": "Public street fire alarm boxes (Feuermelder)",
+  "status": "removed 1960s",
+  "since": "",
+  "note": "878 public boxes around 1900; street boxes taken down gradually in the 1960s",
+  "source_url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/25292/pdf/Lexikon_der_Hamburger_Feuerwehr.pdf"
+ },
+ {
+  "city": "Tokyo",
+  "country": "Japan",
+  "system": "Public street fire alarm boxes",
+  "status": "removed 1974",
+  "since": "1920",
+  "note": "First boxes at Nihonbashi in April 1920; phased out 1972 to 1974",
+  "source_url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_69.html"
+ },
+ {
+  "city": "Sydney",
+  "country": "Australia",
+  "system": "Telephone street fire alarms wired to the headquarters switchboard",
+  "status": "removed 1960s",
+  "since": "1890",
+  "note": "Removed in the 1960s as private and public phones spread; headquarters switchboard withdrawn 1969",
+  "source_url": "https://www.museumoffire.net/single-post/the-watchroom-the-nerve-centre-of-a-fire-station"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "NPR: FCC final report on the Hawaii false alert",
+  "url": "https://www.npr.org/sections/thetwo-way/2018/04/11/601394064/federal-communications-commission-dont-say-this-is-not-a-drill-during-drills",
+  "why": "Summary of the FCC's final report on what went wrong and what it recommended."
+ },
+ {
+  "title": "GOV.UK: Fire and rescue incident statistics",
+  "url": "https://www.gov.uk/government/statistics/fire-and-rescue-incident-statistics-year-ending-march-2025/fire-and-rescue-incident-statistics-year-ending-march-2025",
+  "why": "Official false alarm counts for England, updated every quarter."
+ },
+ {
+  "title": "COPS / POP: False Burglar Alarms",
+  "url": "https://popcenter.asu.edu/sites/default/files/problems/PDFs/false_alarms_2nded.pdf",
+  "why": "A police guide to why most alarm calls are false and how verified response works."
+ },
+ {
+  "title": "911.gov: Next Generation 911",
+  "url": "https://www.911.gov/issues/ng911",
+  "why": "The US National 911 Program's plain explainer of NG911."
+ },
+ {
+  "title": "EENA: Delegated Regulation 2023/444 info hub",
+  "url": "https://eena.org/knowledge-hub/knowledge-hub-dr-2023-444-info-hub/",
+  "why": "Country-by-country status of Europe's move to NG112 and real-time text."
+ },
+ {
+  "title": "Ofcom: Moving landline phones to digital",
+  "url": "https://ofcom.org.uk/phones-telecoms-and-internet/advice-for-consumers/future-of-landline-calls",
+  "why": "What the copper switch-off means for care alarms and power cuts."
+ }
+]

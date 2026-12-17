@@ -1,0 +1,536 @@
+[
+ {
+  "term": "112",
+  "definition": "The single European emergency number since 1991, free across the EU and the only national number in eight member states.",
+  "section": "numbers",
+  "source_url": "https://digital-strategy.ec.europa.eu/en/policies/112"
+ },
+ {
+  "term": "911",
+  "definition": "The US and Canadian emergency number, first dialed in Haleyville, Alabama, on February 16, 1968.",
+  "section": "numbers",
+  "source_url": "https://nleomf.org/history-blotter-first-9-1-1-call-is-placed-on-feb-16-1968/"
+ },
+ {
+  "term": "988",
+  "definition": "The US number for the 988 Suicide and Crisis Lifeline, live nationwide from July 16, 2022.",
+  "section": "numbers",
+  "source_url": "https://www.fcc.gov/988-suicide-and-crisis-lifeline"
+ },
+ {
+  "term": "999",
+  "definition": "The UK's emergency number, introduced in London on June 30, 1937; 112 reaches the same service.",
+  "section": "numbers",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/the-999-service-is-80-years-old-today-2042177"
+ },
+ {
+  "term": "Advanced Mobile Location (AML)",
+  "definition": "A protocol in which a smartphone sends its own GNSS and Wi-Fi location to emergency services by SMS or HTTPS during an emergency call.",
+  "section": "numbers",
+  "source_url": "https://eena.org/advanced-mobile-location/"
+ },
+ {
+  "term": "alarm",
+  "definition": "A warning signal, the device that makes it, or the call for help itself. The word likely comes from the Italian all'arme, \"to arms!\"",
+  "section": "basics",
+  "source_url": "https://www.merriam-webster.com/dictionary/alarm"
+ },
+ {
+  "term": "Alarm processing time",
+  "definition": "Time from answering an alarm to beginning notification of responders; NFPA 1221 set 64 seconds for 90 percent.",
+  "section": "dispatch",
+  "source_url": "https://www.iaedjournal.org/link-fire-chain"
+ },
+ {
+  "term": "Alert fatigue",
+  "definition": "The concern that frequent or irrelevant alerts lead people to ignore them or opt out.",
+  "section": "false",
+  "source_url": "https://docs.fcc.gov/public/attachments/FCC-23-30A1.pdf"
+ },
+ {
+  "term": "Alert signal",
+  "definition": "In the US civil defense code, a three-to-five-minute steady siren tone meaning turn on radio or TV for emergency information.",
+  "section": "sirens",
+  "source_url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open"
+ },
+ {
+  "term": "alerting authority",
+  "definition": "A jurisdiction with the designated authority to alert and warn the public, such as a state or county emergency agency.",
+  "section": "basics",
+  "source_url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/faqs"
+ },
+ {
+  "term": "all-hands",
+  "definition": "FDNY's level just below a second alarm, with 12 units in 2006 figures; the department does not use a \"one-alarm\" label.",
+  "section": "basics",
+  "source_url": "https://www.slate.com/articles/news_and_politics/explainer/2006/05/how_big_is_a_10alarm_fire.html"
+ },
+ {
+  "term": "AMBER Alert",
+  "definition": "An urgent bulletin about an abducted child; AMBER stands for America's Missing: Broadcast Emergency Response.",
+  "section": "phones",
+  "source_url": "https://amberalert.ojp.gov/about/faqs"
+ },
+ {
+  "term": "Area box number",
+  "definition": "A number assigned to a geographic patch of coverage and used to alert companies, as in BOX 41-A.",
+  "section": "dispatch",
+  "source_url": "https://clearfieldcountypa.gov/DocumentCenter/View/570/709-Box-Alarm-System-PDF"
+ },
+ {
+  "term": "Area Mail",
+  "definition": "NTT Docomo's broadcast alert service for phones, carrying earthquake warnings from December 10, 2007.",
+  "section": "phones",
+  "source_url": "https://www.docomo.ne.jp/info/news_release/page/071126_00.html"
+ },
+ {
+  "term": "Attack warning signal",
+  "definition": "In the US civil defense code, a three-to-five-minute wavering siren tone, or short horn blasts, meaning an actual attack has been detected.",
+  "section": "sirens",
+  "source_url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open"
+ },
+ {
+  "term": "Attention signal",
+  "definition": "Two tones, 853 Hz and 960 Hz, sounded together for 8 to 25 seconds in an EAS alert, carried over from EBS.",
+  "section": "broadcast",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-1994-12-28/html/94-31317.htm"
+ },
+ {
+  "term": "BARS",
+  "definition": "Box Alarm Reporting System: New York's mechanical pull boxes that send a coded alarm to the fire department only.",
+  "section": "boxes",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf"
+ },
+ {
+  "term": "Bounce-back message",
+  "definition": "An automatic reply US carriers must send when someone texts 911 where text-to-911 is not available.",
+  "section": "numbers",
+  "source_url": "https://www.fcc.gov/consumers/guides/what-you-need-know-about-text-911"
+ },
+ {
+  "term": "box number",
+  "definition": "The number that identifies a street alarm box. Box numbers never contain a zero, because a zero could not be rung on a gong.",
+  "section": "basics",
+  "source_url": "https://www.ffam.org/early-american-fire-alarm-systems/"
+ },
+ {
+  "term": "Call challenging",
+  "definition": "Questioning the caller or alarm company before sending crews to an automatic alarm; used by 41 of England's 42 fire services in 2018.",
+  "section": "false",
+  "source_url": "https://www.gov.uk/government/publications/trends-in-fire-false-alarms-and-fire-false-alarm-policies/trends-in-fire-false-alarms-and-fire-false-alarm-policies"
+ },
+ {
+  "term": "CD mark",
+  "definition": "A small triangle printed on US radio dials at the CONELRAD frequencies; required on radios sold until 1963.",
+  "section": "broadcast",
+  "source_url": "https://www.smithsonianmag.com/air-space-magazine/stay-tuned-129674970/"
+ },
+ {
+  "term": "Cell broadcast",
+  "definition": "A way of sending one message per cell tower to every phone attached to it, without tracking individual phones.",
+  "section": "phones",
+  "source_url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2019/12/BoR_%2819%29_255_BEREC_Guidelines_on_PWS_publish.pdf"
+ },
+ {
+  "term": "Closed circuit (resting current)",
+  "definition": "A wiring scheme in which current flows constantly and the box signals by briefly breaking it, so a cut wire shows as a fault.",
+  "section": "boxes",
+  "source_url": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf"
+ },
+ {
+  "term": "Code wheel",
+  "definition": "The notched wheel inside a box whose teeth open and close the circuit to spell out the box number in pulses.",
+  "section": "boxes",
+  "source_url": "https://patents.google.com/patent/US17355"
+ },
+ {
+  "term": "Common Alerting Protocol (CAP)",
+  "definition": "The standard data format FEMA uses to share public alerts with apps, websites and other services.",
+  "section": "next",
+  "source_url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/technology-developers/all-hazards-information-feed"
+ },
+ {
+  "term": "CONELRAD",
+  "definition": "The US emergency radio plan from 1951 to 1963 that silenced normal stations in an attack and used 640 and 1240 kHz for civil defense news.",
+  "section": "broadcast",
+  "source_url": "https://www.smithsonianmag.com/air-space-magazine/stay-tuned-129674970/"
+ },
+ {
+  "term": "curfew",
+  "definition": "From Anglo-French coverfeu, cover-fire: an evening bell that told households to cover their hearth fires for the night.",
+  "section": "history",
+  "source_url": "https://www.merriam-webster.com/dictionary/curfew"
+ },
+ {
+  "term": "DACT",
+  "definition": "Digital alarm communicator transmitter - the dialer that sends a building fire alarm's signal to a monitoring center over phone lines.",
+  "section": "next",
+  "source_url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/fire-alarm-transmission-signals"
+ },
+ {
+  "term": "Dispatchable location",
+  "definition": "A validated street address plus details such as suite or apartment number, delivered to the PSAP with a 911 call.",
+  "section": "numbers",
+  "source_url": "https://www.911.gov/issues/legislation-and-policy/kari-s-law-and-ray-baum-s-act"
+ },
+ {
+  "term": "Earthquake Early Warning",
+  "definition": "Japan's warning, public since October 1, 2007, issued from the first detected P-wave before strong shaking arrives.",
+  "section": "phones",
+  "source_url": "https://www.jma.go.jp/jma/en/Activities/eew.html"
+ },
+ {
+  "term": "eCall",
+  "definition": "A system in new EU cars that dials 112 automatically after a serious crash and sends the vehicle's location.",
+  "section": "numbers",
+  "source_url": "https://digital-strategy.ec.europa.eu/en/policies/112"
+ },
+ {
+  "term": "Electro-mechanical siren",
+  "definition": "A siren that makes sound by spinning a motor-driven rotor inside a ported stator, chopping a stream of air into pulses; the chopping rate sets the pitch.",
+  "section": "sirens",
+  "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/2001-130%20Electro-Mechanical%20Siren%20Manual%20%7C%20255369.pdf"
+ },
+ {
+  "term": "Electronic siren",
+  "definition": "A siren that uses amplifiers and loudspeakers instead of a rotor; it can play many tones and, on many models, voice messages.",
+  "section": "sirens",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1950.pdf"
+ },
+ {
+  "term": "Emergency Alert System (EAS)",
+  "definition": "The US system that replaced EBS under a 1994 FCC rule; it uses digital header codes that receiving equipment reads, followed by an attention signal and the message.",
+  "section": "broadcast",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-1994-12-28/html/94-31317.htm"
+ },
+ {
+  "term": "Emergency Broadcast System (EBS)",
+  "definition": "The US emergency broadcast network from 1963, relayed station to station and announced by a two-tone attention signal; replaced by the Emergency Alert System.",
+  "section": "broadcast",
+  "source_url": "https://nuke.fas.org/guide/usa/c3i/ebs.htm"
+ },
+ {
+  "term": "Emergency Call Person",
+  "definition": "Australia's term for the operator that answers 000 and 112 first and transfers the call; Telstra has held the role since 1961.",
+  "section": "numbers",
+  "source_url": "https://www.telstra.com.au/exchange/how-triple-zero-works--the-ecosystem-behind-a-call-for-help--"
+ },
+ {
+  "term": "Emergency SOS via satellite",
+  "definition": "A phone feature that sends a short emergency message by satellite when no cell or Wi-Fi signal is available.",
+  "section": "next",
+  "source_url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/"
+ },
+ {
+  "term": "Enhanced 911 (E911)",
+  "definition": "911 service that routes a call automatically to the right PSAP and shows the call taker a callback number and address.",
+  "section": "numbers",
+  "source_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-04-55/html/GAOREPORTS-GAO-04-55.htm"
+ },
+ {
+  "term": "ERS",
+  "definition": "Emergency Reporting System: New York's two-button voice boxes, red for fire and blue for police.",
+  "section": "boxes",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf"
+ },
+ {
+  "term": "ESInet",
+  "definition": "Emergency services IP network - the dedicated IP networks to be deployed for emergency centers under NG112.",
+  "section": "next",
+  "source_url": "https://eena.org/our-work/eena-special-focus/next-generation-112/"
+ },
+ {
+  "term": "EU-Alert",
+  "definition": "The generic European name for public warnings by cell broadcast, renamed per country, such as NL-Alert or UK-Alert.",
+  "section": "phones",
+  "source_url": "https://www.etsi.org/deliver/etsi_ts/102900_102999/102900/01.03.01_60/ts_102900v010301p.pdf"
+ },
+ {
+  "term": "Extra alarm",
+  "definition": "Chicago's term for an incident commander's request for more personnel and apparatus, graded 2-11, 3-11 and up.",
+  "section": "dispatch",
+  "source_url": "https://www.chicago.gov/city/en/depts/cfd/supp_info/cfd_definitions.html"
+ },
+ {
+  "term": "False alarm due to apparatus",
+  "definition": "An English fire statistics category for false alarms set off by a detector, panel or system rather than by a person; 70 percent of England's fire false alarms in the year ending March 2025.",
+  "section": "false",
+  "source_url": "https://www.gov.uk/government/statistics/fire-and-rescue-incident-statistics-year-ending-march-2025/fire-and-rescue-incident-statistics-year-ending-march-2025"
+ },
+ {
+  "term": "fire alarm telegraph",
+  "definition": "A city network of street signal boxes wired to a central office, which relays alarms to fire stations and public bells. Boston's, from 1852, is counted as the first.",
+  "section": "history",
+  "source_url": "https://ethw.org/Milestones:Electric_Fire_Alarm_System,_1852"
+ },
+ {
+  "term": "first alarm",
+  "definition": "The set amount of equipment and staff sent to a normal-size fire; in San Diego, four engines, one truck and two battalion chiefs for a house fire.",
+  "section": "basics",
+  "source_url": "https://www.sandiego.gov/fire/about/fireterms"
+ },
+ {
+  "term": "Growl test",
+  "definition": "A siren check so short that the siren never reaches significant volume, but long enough for officials to confirm it works; FEMA's 1980 guide accepted it.",
+  "section": "sirens",
+  "source_url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open"
+ },
+ {
+  "term": "Hesa Fredrik",
+  "definition": "Sweden's outdoor warning signal, nicknamed 'Hoarse Fredrik' after a remark at its first test in 1931; tested four times a year.",
+  "section": "sirens",
+  "source_url": "https://www.mynewsdesk.com/se/mcf/pressreleases/varningssystemet-hesa-fredrik-fyller-90-aar-3125593"
+ },
+ {
+  "term": "hi-no-mi yagura",
+  "definition": "Edo-period timber fire watchtowers about 9 meters high; tradition holds that Edo had one about every 10 blocks.",
+  "section": "history",
+  "source_url": "https://projects.mcah.columbia.edu/jaanus/node/4095"
+ },
+ {
+  "term": "IPAWS",
+  "definition": "FEMA's Integrated Public Alert and Warning System, through which authorized officials typically create EAS and phone alerts.",
+  "section": "broadcast",
+  "source_url": "https://www.fcc.gov/emergency-alert-system"
+ },
+ {
+  "term": "J-Alert",
+  "definition": "Japan's national instant alert system, running since February 2007, which automatically sets off municipal outdoor loudspeakers and other channels.",
+  "section": "broadcast",
+  "source_url": "https://www.fdma.go.jp/publication/hakusho/r7/chapter3/section1/69260.html"
+ },
+ {
+  "term": "Joker",
+  "definition": "Chicago's 1877 device that routed an alarm from a street box straight to the nearest station, opened the doors and rang the gong.",
+  "section": "dispatch",
+  "source_url": "https://www.chipublib.org/blogs/post/technology-that-changed-chicago-calling-911-1860-1877/"
+ },
+ {
+  "term": "Kari's Law",
+  "definition": "US rule, effective February 16, 2020, that multi-line phone systems must allow direct dialing of 911 without a prefix and notify a central point.",
+  "section": "numbers",
+  "source_url": "https://www.911.gov/issues/legislation-and-policy/kari-s-law-and-ray-baum-s-act"
+ },
+ {
+  "term": "Line box",
+  "definition": "A running-card response for an address on the border between two communities.",
+  "section": "dispatch",
+  "source_url": "https://www.fireengineering.com/firefighting/preplanning-your-response-it-s-in-the-cards/"
+ },
+ {
+  "term": "Location-based SMS",
+  "definition": "Ordinary text messages sent one by one to each phone the network places in an area.",
+  "section": "phones",
+  "source_url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2019/12/BoR_%2819%29_255_BEREC_Guidelines_on_PWS_publish.pdf"
+ },
+ {
+  "term": "Make pumps",
+  "definition": "London Fire Brigade assistance message asking for a total number of fire engines, as in make pumps eight.",
+  "section": "dispatch",
+  "source_url": "https://www.london-fire.gov.uk/media/crxjq4gu/foi-response-foia84401.pdf"
+ },
+ {
+  "term": "master box",
+  "definition": "A public alarm box installed inside a building, often in the lobby.",
+  "section": "basics",
+  "source_url": "https://www.securitysales.com/columns/psa-public-emergency-alarm-systems/"
+ },
+ {
+  "term": "MoWaS",
+  "definition": "Germany's Modular Warning System, built since 2001 on the satellite warning system SatWaS, which relays official warnings to broadcasters and other warning channels.",
+  "section": "broadcast",
+  "source_url": "https://www.bundestag.de/resource/blob/855876/WD-10-045-21-pdf.pdf"
+ },
+ {
+  "term": "National Alert",
+  "definition": "The top WEA class, issued by the President or the FEMA Administrator, which cannot be blocked; earlier called Presidential Alert.",
+  "section": "phones",
+  "source_url": "https://www.fcc.gov/sites/default/files/Wireless_Emergency_Alerts_wea.pdf"
+ },
+ {
+  "term": "Next Generation 911 (NG911)",
+  "definition": "A digital, IP-based 911 system designed to carry voice, photos, videos and text to call centers.",
+  "section": "next",
+  "source_url": "https://www.911.gov/issues/ng911"
+ },
+ {
+  "term": "NG112",
+  "definition": "Europe's IP-based emergency calling architecture, able to receive voice, location, real-time text, photos and video.",
+  "section": "next",
+  "source_url": "https://eena.org/our-work/eena-special-focus/next-generation-112/"
+ },
+ {
+  "term": "Non-interfering box",
+  "definition": "A box that holds its signal while another is on the line, retries at the end of each round and gives up after a set count.",
+  "section": "boxes",
+  "source_url": "https://patents.google.com/patent/US1244587"
+ },
+ {
+  "term": "Osborne Firefinder",
+  "definition": "A lookout's sighting table, designed in 1911, with a map under glass ringed by 360 degrees for taking a bearing on smoke.",
+  "section": "history",
+  "source_url": "https://www.historylink.org/file/23254"
+ },
+ {
+  "term": "Primary Entry Point (PEP) station",
+  "definition": "One of FEMA's 77 designated broadcast stations that receive national alerts first and can reach 90 percent of the US population.",
+  "section": "broadcast",
+  "source_url": "https://www.fema.gov/sites/default/files/documents/fema_ipaws_national_test.pdf"
+ },
+ {
+  "term": "PSAC",
+  "definition": "Public Safety Answering Center: one of New York's two consolidated emergency call and dispatch centers.",
+  "section": "dispatch",
+  "source_url": "https://s-media.nyc.gov/agencies/lpc/lp/2668.pdf"
+ },
+ {
+  "term": "PSAP",
+  "definition": "Public safety answering point: the center that answers 911 calls; a primary PSAP receives calls directly, a secondary one only by transfer.",
+  "section": "numbers",
+  "source_url": "https://www.911.gov/assets/2021-911-Profile-Database-Report_FINAL.pdf"
+ },
+ {
+  "term": "PSTN switch-off",
+  "definition": "The retirement of the old copper public telephone network; BT plans to finish by January 31, 2027.",
+  "section": "next",
+  "source_url": "https://ofcom.org.uk/phones-telecoms-and-internet/advice-for-consumers/future-of-landline-calls"
+ },
+ {
+  "term": "public emergency alarm reporting system",
+  "definition": "NFPA 72's term for municipal alarm networks of boxes and processing equipment on wired or wireless networks.",
+  "section": "basics",
+  "source_url": "https://www.securitysales.com/columns/psa-public-emergency-alarm-systems/"
+ },
+ {
+  "term": "Punch register",
+  "definition": "A central-office recorder that takes an incoming box signal and records on paper which box was pulled.",
+  "section": "boxes",
+  "source_url": "https://music.si.edu/object/nmah_890569"
+ },
+ {
+  "term": "rattle watch",
+  "definition": "New Amsterdam's night patrol, begun in 1658 with eight men who carried wooden rattles to sound the alarm.",
+  "section": "history",
+  "source_url": "https://www.nycfiremuseum.org/the-colonial-period"
+ },
+ {
+  "term": "Real Time Text (RTT)",
+  "definition": "Text sent as it is typed; EU member states must offer it for emergency calls by June 28, 2027.",
+  "section": "next",
+  "source_url": "https://eena.org/knowledge-hub/knowledge-hub-dr-2023-444-info-hub/"
+ },
+ {
+  "term": "Rounds",
+  "definition": "Repetitions of a box number sent by one pull of a box; Boston's boxes send four.",
+  "section": "boxes",
+  "source_url": "https://bostonfirehistory.org/fire-alarm/hardware/"
+ },
+ {
+  "term": "running call",
+  "definition": "In London before 1880, the only way to summon the brigade: running to a fire station or street station.",
+  "section": "history",
+  "source_url": "https://www.london-fire.gov.uk/museum/london-fire-brigade-history-and-stories/equipment-and-uniforms/communications-in-london-fire-brigade/"
+ },
+ {
+  "term": "Running card",
+  "definition": "A prewritten list of the companies due at a location for the first alarm and each extra alarm; also box card or run card.",
+  "section": "dispatch",
+  "source_url": "https://www.fireengineering.com/firefighting/preplanning-your-response-it-s-in-the-cards/"
+ },
+ {
+  "term": "second alarm",
+  "definition": "A call for another complement of first-alarm units on top of the initial response; third and higher alarms add more.",
+  "section": "basics",
+  "source_url": "https://www.sandiego.gov/fire/about/fireterms"
+ },
+ {
+  "term": "Selective sounding",
+  "definition": "Setting off only the sirens inside a warned area instead of every siren in a county.",
+  "section": "sirens",
+  "source_url": "https://sedgwickcounty.org/emergency-management/history/outdoor-warning-siren-history"
+ },
+ {
+  "term": "SEWS",
+  "definition": "Australia's Standard Emergency Warning Signal, up to 10 seconds of the cyclone warning sound played before an official emergency warning.",
+  "section": "broadcast",
+  "source_url": "https://www.police.vic.gov.au/sites/default/files/2019-01/2016_SEWS-Guidelines.pdf"
+ },
+ {
+  "term": "signal box",
+  "definition": "The street box of a fire alarm telegraph. In Boston's 1852 design, turning its weighted crank six times sent a code naming the district and station.",
+  "section": "history",
+  "source_url": "https://bostonfirehistory.org/wp-content/uploads/sites/51/2019/12/onthemunicipaltelegraph-1852.pdf"
+ },
+ {
+  "term": "SIP",
+  "definition": "Session Initiation Protocol, the internet calling format the FCC requires carriers to use when delivering 911 traffic to NG911 systems.",
+  "section": "next",
+  "source_url": "https://www.federalregister.gov/documents/2024/09/24/2024-18603/facilitating-implementation-of-next-generation-911-services-ng911-location-based-routing-for"
+ },
+ {
+  "term": "still alarm",
+  "definition": "A single-unit response to a small call such as an electrical short, a fence fire or wires down.",
+  "section": "basics",
+  "source_url": "https://www.sandiego.gov/fire/about/fireterms"
+ },
+ {
+  "term": "striking machine",
+  "definition": "An electromagnetic device at an alarm bell that struck the district number on command from the central office.",
+  "section": "history",
+  "source_url": "https://bostonfirehistory.org/wp-content/uploads/sites/51/2019/12/onthemunicipaltelegraph-1852.pdf"
+ },
+ {
+  "term": "Take Action alert",
+  "definition": "The more severe of the two warning levels in Google's Android Earthquake Alerts, above Be Aware alerts.",
+  "section": "false",
+  "source_url": "https://www.euronews.com/2025/07/28/google-admits-earthquake-alert-system-failed-to-warn-most-users-before-2023-turkey-quake"
+ },
+ {
+  "term": "tocsin",
+  "definition": "An alarm bell or the ringing of one; for a long time, church bells rung to alert villagers to important events, attacks among them.",
+  "section": "basics",
+  "source_url": "https://www.merriam-webster.com/dictionary/tocsin"
+ },
+ {
+  "term": "Tone-out",
+  "definition": "Audio alert tones a dispatcher sends to wake a specific station or apparatus before the voice message.",
+  "section": "dispatch",
+  "source_url": "https://www.providenceri.gov/wp-content/uploads/2026/03/PVD26-31-IT-RFP-Vocal-Fire-Alarm-System-FY2027-MT-52617.pdf"
+ },
+ {
+  "term": "Unwanted fire alarm signal (UFAS)",
+  "definition": "Scottish fire service term for an automatic fire alarm that brings no fire; often caused by cooking fumes, dust or a lack of maintenance.",
+  "section": "false",
+  "source_url": "https://www.firescotland.gov.uk/news/more-than-30-000-incidents-involving-unwanted-fire-alarm-signals-were-attended-by-firefighters-across-scotland-last-year-the-equivalent-of-around-80-a-day"
+ },
+ {
+  "term": "verified response",
+  "definition": "A policy requiring alarm companies to confirm a burglar alarm is real before police are sent; holdup, duress and panic alarms are exempt.",
+  "section": "basics",
+  "source_url": "https://popcenter.asu.edu/problems/false_alarms/4"
+ },
+ {
+  "term": "Wail",
+  "definition": "A siren tone that sweeps up and down in pitch; on the Federal Signal 2001-130 it runs from 470 to 790 Hz over 10 seconds.",
+  "section": "sirens",
+  "source_url": "https://www.fedsig.com/sites/default/files/resource_library_document/2001-130%20Electro-Mechanical%20Siren%20Manual%20%7C%20255369.pdf"
+ },
+ {
+  "term": "Warntag",
+  "definition": "Germany's national warning day, held on the second Thursday in September, when the federal warning system sends a test alert to every channel.",
+  "section": "sirens",
+  "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/bundesweiter-warntag-2383690"
+ },
+ {
+  "term": "Water alarm (Wasseralarm)",
+  "definition": "Switzerland's dam-failure siren signal: 12 low continuous tones of 20 seconds with 10-second gaps, meaning leave the area immediately.",
+  "section": "sirens",
+  "source_url": "https://www.babs.admin.ch/en/siren-test"
+ },
+ {
+  "term": "Wireless Emergency Alerts (WEA)",
+  "definition": "The US system of geographically targeted, text-like alerts sent from cell towers, operational since 2012.",
+  "section": "phones",
+  "source_url": "https://www.fcc.gov/sites/default/files/Wireless_Emergency_Alerts_wea.pdf"
+ }
+]

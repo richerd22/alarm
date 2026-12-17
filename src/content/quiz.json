@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Who designed Boston's 1852 fire alarm telegraph?",
+  "options": [
+   "Samuel Morse",
+   "William F. Channing, with Moses G. Farmer",
+   "Thomas Edison",
+   "John Gamewell alone"
+  ],
+  "answer": 1,
+  "why": "Channing, a Boston physician, designed it and Farmer built it; their patent followed in 1857.",
+  "section": "history"
+ },
+ {
+  "q": "What did a night watch in early New York carry to raise the alarm?",
+  "options": [
+   "Whistles",
+   "Wooden rattles",
+   "Drums",
+   "Flares"
+  ],
+  "answer": 1,
+  "why": "The rattle watch sounded the alarm with wooden rattles.",
+  "section": "history"
+ },
+ {
+  "q": "What does \"a three-alarm fire\" tell you?",
+  "options": [
+   "Exactly 3 trucks came",
+   "More crews were called, in an amount that varies by city",
+   "Three people called it in",
+   "It burned for three hours"
+  ],
+  "answer": 1,
+  "why": "Each alarm level adds crews, but the size of each step is set locally.",
+  "section": "basics"
+ },
+ {
+  "q": "Box numbers on the old telegraph systems were sent as...",
+  "options": [
+   "Spoken words",
+   "Groups of taps or pulses",
+   "Colored lights",
+   "Written cards"
+  ],
+  "answer": 1,
+  "why": "The box's toothed wheel opened and closed the circuit, sending its number as a code.",
+  "section": "boxes"
+ },
+ {
+  "q": "When does the Netherlands test its sirens?",
+  "options": [
+   "Every Sunday at 9",
+   "Noon on the first Monday of every month",
+   "Once a year in May",
+   "Never"
+  ],
+  "answer": 1,
+  "why": "For 1 minute and 26 seconds, without a break.",
+  "section": "sirens"
+ },
+ {
+  "q": "What does \"Hesa Fredrik\" mean?",
+  "options": [
+   "Hoarse Fredrik",
+   "Fire Fredrik",
+   "Hello Fredrik",
+   "Loud bell"
+  ],
+  "answer": 0,
+  "why": "It's the Swedish nickname for the outdoor warning signal.",
+  "section": "sirens"
+ },
+ {
+  "q": "What are the two tones of the US attention signal?",
+  "options": [
+   "440 Hz and 880 Hz",
+   "853 Hz and 960 Hz",
+   "1,000 Hz only",
+   "60 Hz and 120 Hz"
+  ],
+  "answer": 1,
+  "why": "Played together, carried over from the Emergency Broadcast System to the Emergency Alert System.",
+  "section": "broadcast"
+ },
+ {
+  "q": "Why did the FCC fine Viacom and ESPN in 2015?",
+  "options": [
+   "For skipping a test",
+   "For a movie ad that used actual EAS codes",
+   "For a late hurricane warning",
+   "For a fake 911 number"
+  ],
+  "answer": 1,
+  "why": "Viacom was fined $1,120,000 and ESPN $280,000 over a commercial for Olympus Has Fallen.",
+  "section": "broadcast"
+ },
+ {
+  "q": "Why didn't the UK pick 707, which spells SOS on the dial?",
+  "options": [
+   "It was taken by a bank",
+   "The equipment of the day could not handle it",
+   "It was too long",
+   "Parliament voted it down"
+  ],
+  "answer": 1,
+  "why": "333 was also weighed; 999 was chosen as the most practical.",
+  "section": "numbers"
+ },
+ {
+  "q": "Where was the first 911 call placed?",
+  "options": [
+   "New York City",
+   "Haleyville, Alabama",
+   "Washington, D.C.",
+   "Los Angeles"
+  ],
+  "answer": 1,
+  "why": "On February 16, 1968.",
+  "section": "numbers"
+ },
+ {
+  "q": "Why does New Zealand use 111?",
+  "options": [
+   "It was cheaper to print",
+   "NZ dials ran in reverse to British ones, so 111 sent the same pulses as 999",
+   "It matched the police radio code",
+   "A public vote"
+  ],
+  "answer": 1,
+  "why": "It was also easy to set up on coin boxes so calls cost nothing.",
+  "section": "numbers"
+ },
+ {
+  "q": "How does cell broadcast reach your phone?",
+  "options": [
+   "As a text to your number",
+   "As one message to every phone in range of chosen towers",
+   "Through an app only",
+   "By email"
+  ],
+  "answer": 1,
+  "why": "It needs no phone numbers at all, which is why it can reach everyone in an area at once.",
+  "section": "phones"
+ },
+ {
+  "q": "In England, roughly how many fire service callouts are false alarms?",
+  "options": [
+   "1 in 100",
+   "About 4 in 10",
+   "9 in 10",
+   "None"
+  ],
+  "answer": 1,
+  "why": "Most of those come from the alarm equipment itself.",
+  "section": "false"
+ },
+ {
+  "q": "What did the FCC find behind the January 2018 Hawaii missile alert?",
+  "options": [
+   "A hacker",
+   "A combination of human error and inadequate safeguards",
+   "A solar storm",
+   "A broken siren"
+  ],
+  "answer": 1,
+  "why": "The agency had run the same drill six times in the eight days before.",
+  "section": "false"
+ },
+ {
+  "q": "What is Next Generation 911?",
+  "options": [
+   "A new phone number",
+   "Emergency calling over internet-protocol networks that can carry text, photos, video and location",
+   "A satellite",
+   "A siren model"
+  ],
+  "answer": 1,
+  "why": "Europe's version is NG112.",
+  "section": "next"
+ }
+]

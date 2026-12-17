@@ -1,0 +1,80 @@
+{
+ "title": "The Alarm: how cities raise the alarm - fire alarm boxes, sirens, 911, 999 and 112, emergency broadcasts and phone alerts",
+ "description": "An independent, cited field guide to how cities and countries raise the alarm: night watchmen and bells, the 1852 fire alarm telegraph, street boxes and dispatch, outdoor warning sirens and test days, emergency broadcasts, 999, 911 and 112, phone alerts, false alarms and what comes next.",
+ "paths": [
+  {
+   "who": "Saw a red box on a pole",
+   "title": "The box",
+   "blurb": "How a street alarm box works, where they still stand and what happens when one comes in.",
+   "slugs": [
+    "boxes",
+    "history",
+    "dispatch"
+   ]
+  },
+  {
+   "who": "Heard a siren test",
+   "title": "The siren",
+   "blurb": "Warning sirens, national test days and the broadcasts behind them.",
+   "slugs": [
+    "sirens",
+    "broadcast",
+    "phones"
+   ]
+  },
+  {
+   "who": "Wondered why 911",
+   "title": "The number",
+   "blurb": "How 999, 911 and 112 began, and where your call goes.",
+   "slugs": [
+    "numbers",
+    "phones",
+    "next"
+   ]
+  },
+  {
+   "who": "Here for the stories",
+   "title": "The false alarm",
+   "blurb": "Missile alerts sent by mistake, warnings that came late, and how it all began.",
+   "slugs": [
+    "false",
+    "history",
+    "basics"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When was the first fire alarm telegraph?",
+   "a": "Boston's fire alarm telegraph, designed by William F. Channing with Moses G. Farmer, took its first alarm in April 1852. Street boxes sent a coded signal that told a central office where the fire was."
+  },
+  {
+   "q": "What does a three-alarm fire mean?",
+   "a": "Each extra alarm calls more engines and crews, but how many depends on the city. A three-alarm fire in one place can mean a very different response from a three-alarm fire somewhere else."
+  },
+  {
+   "q": "Why is the UK emergency number 999?",
+   "a": "After a fatal fire in 1935, a committee studied how operators could spot emergency calls. 707 and 333 were considered, but the equipment of the day could not handle them, and 999 began in London on June 30, 1937."
+  },
+  {
+   "q": "Why is it 911 in the US?",
+   "a": "9-1-1 is short, easy to remember and quick to dial, and it had never been assigned as an office code, area code or service code. The first 911 call was placed in Haleyville, Alabama, on February 16, 1968."
+  },
+  {
+   "q": "What is 112?",
+   "a": "112 became the single European emergency number in 1991 and is free to call anywhere in the EU. The mobile phone standard also has phones treat 112 as an emergency number, even with no SIM."
+  },
+  {
+   "q": "When are siren tests?",
+   "a": "It depends on the country. The Netherlands sounds its sirens at noon on the first Monday of every month; Sweden, Germany, Switzerland and others run their own schedules, listed on the siren tests page."
+  },
+  {
+   "q": "What caused the 2018 Hawaii missile alert?",
+   "a": "The FCC found that a combination of human error and inadequate safeguards contributed to the false alert, and that there were no procedures to stop one person from sending it by mistake."
+  },
+  {
+   "q": "What is cell broadcast?",
+   "a": "One message sent to every phone within range of chosen cell towers, without needing anyone's number. It carries Wireless Emergency Alerts in the US, EU-Alert in Europe and the UK's Emergency Alerts."
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "country": "Netherlands",
+  "place": "National",
+  "when": "First Monday of each month, 12:00 (not on public holidays or May 4)",
+  "signal": "Continuous siren for 1 minute 26 seconds",
+  "system": "Public warning sirens (WAS)",
+  "source_url": "https://www.government.nl/documents/question-and-answer/public-warning-sirens"
+ },
+ {
+  "country": "Switzerland",
+  "place": "National",
+  "when": "First Wednesday in February, general alarm 13:30; water alarm below dams from 14:00, ending no later than 16:30",
+  "signal": "General alarm: one-minute rising and falling tone; water alarm below dams",
+  "system": "About 7,200 sirens, Alertswiss",
+  "source_url": "https://www.babs.admin.ch/en/siren-test"
+ },
+ {
+  "country": "Germany",
+  "place": "National",
+  "when": "Second Thursday in September, about 11:00 (Warntag); next September 9, 2027, 11:00",
+  "signal": "Test warning via all channels, all-clear about 11:45; local sirens in many towns",
+  "system": "MoWaS, cell broadcast, apps, sirens",
+  "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/bundesweiter-warntag-2383690"
+ },
+ {
+  "country": "Austria",
+  "place": "National except Vienna",
+  "when": "Every Saturday, 12:00",
+  "signal": "Weekly siren test",
+  "system": "Public sirens (more than 8,300)",
+  "source_url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500311"
+ },
+ {
+  "country": "Austria",
+  "place": "National",
+  "when": "First Saturday in October, between 12:00 and 13:00",
+  "signal": "Zivilschutz-Probealarm of all warning signals",
+  "system": "Public sirens, AT-Alert",
+  "source_url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500311"
+ },
+ {
+  "country": "France",
+  "place": "National",
+  "when": "First Wednesday of each month",
+  "signal": "One rising and falling sequence of 1 minute 41 seconds",
+  "system": "National alert signal (sirens)",
+  "source_url": "https://oise.gouv.fr/contenu/telechargement/69153/419437/file/Plaquette alerte à la population.pdf"
+ },
+ {
+  "country": "Czech Republic",
+  "place": "National",
+  "when": "First Wednesday of each month, usually 12:00",
+  "signal": "Siren test followed by spoken 'Zkouška sirén'",
+  "system": "Public warning sirens",
+  "source_url": "https://hzscr.gov.cz/soubor/sireny-pdf.aspx"
+ },
+ {
+  "country": "Norway",
+  "place": "National",
+  "when": "Second Wednesday in January and June, 12:00",
+  "signal": "'Seek information' signal: three series with one-minute breaks",
+  "system": "About 1,250 warning sirens",
+  "source_url": "https://www.dsb.no/en/Safe-everyday-life/Self-preparedness/what-the-air-raid-sirens-means"
+ },
+ {
+  "country": "Sweden",
+  "place": "National",
+  "when": "First non-holiday Monday of March, June, September and December, 15:00",
+  "signal": "Hesa Fredrik VMA signal",
+  "system": "Outdoor warning system (Hesa Fredrik)",
+  "source_url": "https://www.mynewsdesk.com/se/mcf/pressreleases/varningssystemet-hesa-fredrik-fyller-90-aar-3125593"
+ },
+ {
+  "country": "Finland",
+  "place": "Helsinki",
+  "when": "First Monday of each month, 12:00",
+  "signal": "Steady tone for seven seconds",
+  "system": "Public warning sirens",
+  "source_url": "https://hel.fi/en/news/public-warning-sirens-are-tested-in-helsinki-on-march-7th"
+ },
+ {
+  "country": "Denmark",
+  "place": "National",
+  "when": "First Wednesday in May, 12:00",
+  "signal": "Test alert to phones, a loud tone of about 10 seconds (sounds even on silent)",
+  "system": "S!RENEN mobile alert system",
+  "source_url": "https://www.brs.dk/da/sirenen/sporgsmaal-og-svar/test-foerste-onsdag-i-maj/"
+ },
+ {
+  "country": "Luxembourg",
+  "place": "National",
+  "when": "Monthly (for example Monday, February 2, 2026)",
+  "signal": "Siren network test",
+  "system": "National siren network, LU-Alert",
+  "source_url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/02-fevrier/02-test-systeme-alerte.html"
+ },
+ {
+  "country": "Slovakia",
+  "place": "National",
+  "when": "Monthly on set dates in 2026, January 9 to December 11; schedule lists 12:00",
+  "signal": "Silent telemetry tests most months; loud tests March 13, June 12, September 11 and December 11",
+  "system": "Public warning sirens (national schedule from the Trnava district office)",
+  "source_url": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/ou_trnava/okr/sireny_2026.pdf"
+ },
+ {
+  "country": "Belgium",
+  "place": "National",
+  "when": "First Thursday of each month, between 8:00 and 20:00 (not public holidays); authorities choose whether to use the slot",
+  "signal": "BE-Alert test message beginning 'BE-Alert'",
+  "system": "BE-Alert",
+  "source_url": "https://crisiscentrum.be/sites/default/files/documents/files/cc_nationale_strategie_voor_alarmeringstesten_0.pdf"
+ },
+ {
+  "country": "United States",
+  "place": "Hawaii (Oahu)",
+  "when": "First business day of each month, 11:45 a.m.",
+  "signal": "Sirens and EAS tested together",
+  "system": "Outdoor warning sirens and EAS",
+  "source_url": "https://www8.honolulu.gov/dem/?p=1230"
+ },
+ {
+  "country": "United States",
+  "place": "Quad Cities (Iowa and Illinois)",
+  "when": "First Tuesday of each month (days vary by community)",
+  "signal": "Outdoor warning siren test",
+  "system": "Local outdoor warning sirens",
+  "source_url": "https://www.weather.gov/dvn/sirenFAQ"
+ },
+ {
+  "country": "Japan",
+  "place": "National",
+  "when": "Generally four times a year (since fiscal 2018)",
+  "signal": "Rising chime, 'This is a J-Alert test' three times, town call sign, falling chime",
+  "system": "J-Alert via municipal disaster radio loudspeakers",
+  "source_url": "https://www.fdma.go.jp/about/organization/post-17.html"
+ },
+ {
+  "country": "Canada",
+  "place": "Provinces and territories",
+  "when": "Twice a year, in May (Emergency Preparedness Week) and November",
+  "signal": "Public awareness test alert",
+  "system": "National Public Alerting System (Alert Ready)",
+  "source_url": "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/mrgnc-prprdnss/ntnl-pblc-lrtng-sstm-chr-en.aspx"
+ },
+ {
+  "country": "United States",
+  "place": "National",
+  "when": "Periodic national test (seventh on October 4, 2023: phones 2:18 p.m., broadcasts 2:20 p.m. EDT)",
+  "signal": "EAS and Wireless Emergency Alert test",
+  "system": "IPAWS (EAS and WEA)",
+  "source_url": "https://www.fema.gov/sites/default/files/documents/fema_ipaws_national_test.pdf"
+ }
+]

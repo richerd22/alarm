@@ -1,0 +1,135 @@
+[
+ {
+  "date": "1971-02-20",
+  "place": "United States",
+  "event": "False Emergency Broadcast System activation",
+  "what_happened": "A real national emergency message went out instead of the weekly Saturday test after an operator used the wrong tape; accounts of how long it ran differ.",
+  "source_url": "https://www.history.com/news/america-was-once-tricked-into-believing-nuclear-war-had-begun"
+ },
+ {
+  "date": "2011-11-09",
+  "place": "United States",
+  "event": "First nationwide Emergency Alert System test",
+  "what_happened": "The first national EAS test ran with glitches; FEMA said some viewers and listeners did not receive it.",
+  "source_url": "https://www.govtech.com/em/disaster/Nationwide-Emergency-Alert-System-Test-Not-Without-Glitches.html"
+ },
+ {
+  "date": "2017-08-29",
+  "place": "Hokkaido, Japan",
+  "event": "Missile warning sirens",
+  "what_happened": "Sirens sounded and phone alerts went out around 6 a.m. after a North Korean missile launch; the missile flew over Hokkaido and fell into the sea.",
+  "source_url": "https://www.euronews.com/2017/08/29/alarms-warn-japanese-residents-of-north-korea-missile"
+ },
+ {
+  "date": "2018-01-13",
+  "place": "Hawaii, United States",
+  "event": "False ballistic missile alert",
+  "what_happened": "A statewide ballistic missile alert was sent in error during a drill; the correction followed 38 minutes later.",
+  "source_url": "https://transition.fcc.gov/Daily_Releases/Daily_Business/2018/db0410/DOC-350119A1.pdf"
+ },
+ {
+  "date": "2018-05-07",
+  "place": "Quebec, Canada",
+  "event": "Alert Ready test reaches no phones",
+  "what_happened": "The wireless test in Quebec registered on no devices; system operators blamed a computer coding error.",
+  "source_url": "https://www.cbc.ca/lite/story/1.4654888"
+ },
+ {
+  "date": "2018-10-03",
+  "place": "United States",
+  "event": "First national Wireless Emergency Alert test",
+  "what_happened": "The first nationwide WEA test went to phones under a 'Presidential Alert' header at 2:18 p.m. EDT, followed at 2:20 p.m. by the fourth nationwide EAS test.",
+  "source_url": "https://fletc.gov/press-release/2018/10/02/nationwide-wireless-emergency-alert-test"
+ },
+ {
+  "date": "2020-09-10",
+  "place": "Germany",
+  "event": "First national warning day delayed",
+  "what_happened": "The NINA app's warning reached Berlin and Potsdam at 11:31, after the 11:20 all-clear, because many control centers triggered warnings at once and overloaded the system.",
+  "source_url": "https://www.tagesspiegel.de/berlin/panne-beim-katastrophen-alarm-warum-nina-erst-nach-einer-halben-stunde-warnte/26175494.html"
+ },
+ {
+  "date": "2022-11-15",
+  "place": "United States and Canada",
+  "event": "Satellite SOS on phones",
+  "what_happened": "Apple made Emergency SOS via satellite available on the iPhone 14 lineup.",
+  "source_url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/"
+ },
+ {
+  "date": "2022-12-08",
+  "place": "Germany",
+  "event": "Cell broadcast tested on warning day",
+  "what_happened": "Cell broadcast was tested on a large scale for the first time; the federal civil protection office said more than 90 percent of people were reached by at least one channel.",
+  "source_url": "https://www.tagesspiegel.de/auswertung-von-warntag-mehr-als-90-prozent-der-menschen-erreicht-9984313.html"
+ },
+ {
+  "date": "2023-02-06",
+  "place": "Turkey",
+  "event": "Earthquake early warning shortfall",
+  "what_happened": "Google's Android system underestimated the first quake's magnitude and sent 469 Take Action alerts, when up to 10 million people could have received one.",
+  "source_url": "https://www.euronews.com/2025/07/28/google-admits-earthquake-alert-system-failed-to-warn-most-users-before-2023-turkey-quake"
+ },
+ {
+  "date": "2023-04-23",
+  "place": "United Kingdom",
+  "event": "First national Emergency Alerts test",
+  "what_happened": "Phones were due to sound at 3 p.m., but some compliant devices on some networks got nothing and a review followed.",
+  "source_url": "https://www.computerweekly.com/news/365535526/Emergency-alert-test-review-confirmed-after-small-number-of-mobile-users-excluded"
+ },
+ {
+  "date": "2023-07-01",
+  "place": "Scotland",
+  "event": "Change to automatic alarm response",
+  "what_happened": "The fire service stopped attending workplace automatic alarms unless a fire was confirmed.",
+  "source_url": "https://www.firescotland.gov.uk/news/fire-crews-see-reduction-of-52-false-alarm-call-outs-every-day"
+ },
+ {
+  "date": "2023-08-08",
+  "place": "Lahaina, Hawaii, United States",
+  "event": "Lahaina wildfire warnings",
+  "what_happened": "Only two of five coastal sirens near Lahaina were operable, and about 87 percent of people surveyed did not receive the county's high-wind text, the attorney general's second-phase review found.",
+  "source_url": "https://www.hawaiipublicradio.org/local-news/2024-09-13/attorney-general-report-lahaina-wildfire-investigation"
+ },
+ {
+  "date": "2024-02-22",
+  "place": "United States",
+  "event": "Nationwide wireless outage",
+  "what_happened": "An AT&T outage lasting more than 12 hours blocked more than 92 million calls, including more than 25,000 attempts to reach 911, the FCC found.",
+  "source_url": "https://benton.org/headlines/february-22-2024-att-mobility-network-outage-report-and-findings"
+ },
+ {
+  "date": "2024-07-18",
+  "place": "United States",
+  "event": "FCC adopts Next Generation 911 rules",
+  "what_happened": "Carriers must deliver 911 traffic in IP-based SIP format once a state or local 911 authority makes a valid request.",
+  "source_url": "https://www.federalregister.gov/documents/2024/09/24/2024-18603/facilitating-implementation-of-next-generation-911-services-ng911-location-based-routing-for"
+ },
+ {
+  "date": "2024-10-29",
+  "place": "Valencia, Spain",
+  "event": "Flood alert timing",
+  "what_happened": "The regional phone alert came at 8 p.m., more than 12 hours after a 7:36 a.m. red weather warning, Reuters reported.",
+  "source_url": "https://www.malaymail.com/news/world/2024/11/10/spains-oct-flood-was-its-worst-in-recent-history-heres-what-went-wrong/156322"
+ },
+ {
+  "date": "2025-01-09",
+  "place": "Los Angeles County, United States",
+  "event": "Emergency alert sent county-wide in error",
+  "what_happened": "An alert targeted at one area reached nearly 10 million residents; the county moved local alerts to the state system while it reviewed the problem.",
+  "source_url": "https://lacounty.gov/2025/01/10/los-angeles-county-moves-to-immediately-address-emergency-alert-problems-and-implement-solutions/"
+ },
+ {
+  "date": "2026-05-01",
+  "place": "Manchester, New Hampshire, United States",
+  "event": "Last wired street box signal",
+  "what_happened": "Box 4647 sent the final signal from a street box system begun in 1872.",
+  "source_url": "https://www.firerescue1.com/911-and-dispatch/fire-box-4647-final-rounds-n-h-fd-retires-154-year-old-fire-alarm-box-system-after-final-call"
+ },
+ {
+  "date": "2026-06-09",
+  "place": "Netherlands",
+  "event": "New national siren network announced",
+  "what_happened": "The government announced a new national siren network linked to a Defence detection system, alongside NL-Alert.",
+  "source_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/09/kabinet-komt-met-nieuw-sirenenetwerk"
+ }
+]

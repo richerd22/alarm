@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How an alarm becomes a response | The Alarm</title><meta name="description" content="An alarm is a relay race: someone or something notices trouble, reports it, a person or a rule decides whether it is real, and a dispatcher sends the right crews. The same word covers the warning, the call for help and the size of the response, which is why &quot;a three-alarm fire&quot; means more trucks in "><link rel="canonical" href="https://alarm.cold.fyi/basics/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f2ede4"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How an alarm becomes a response | The Alarm"><meta property="og:description" content="An alarm is a relay race: someone or something notices trouble, reports it, a person or a rule decides whether it is real, and a dispatcher sends the right crews. The same word covers the warning, the call for help and the size of the response, which is why &quot;a three-alarm fire&quot; means more trucks in "><meta property="og:url" content="https://alarm.cold.fyi/basics/">
+<meta property="og:image" content="https://alarm.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('alarm-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How an alarm becomes a response", "description": "An alarm is a relay race: someone or something notices trouble, reports it, a person or a rule decides whether it is real, and a dispatcher sends the right crews. The same word covers the warning, the call for help and the size of the response, which is why \"a three-alarm fire\" means more trucks in ", "url": "https://alarm.cold.fyi/basics/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-17", "image": "https://alarm.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Alarm: how cities raise the alarm", "url": "https://alarm.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Alarm", "item": "https://alarm.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How an alarm becomes a response", "item": "https://alarm.cold.fyi/basics/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a three-alarm fire mean?", "acceptedAnswer": {"@type": "Answer", "text": "Each alarm adds another full first-alarm package of engines, trucks and crews. What that means in numbers depends on the department: in 2006 an FDNY third alarm meant 33 units and 138 firefighters."}}, {"@type": "Question", "name": "What is a still alarm?", "acceptedAnswer": {"@type": "Answer", "text": "A single-unit response to a small problem such as an electrical short, a fence fire or wires down."}}, {"@type": "Question", "name": "Why don't fire alarm box numbers have zeros?", "acceptedAnswer": {"@type": "Answer", "text": "Box numbers were rung out on gongs in firehouses, and a zero could not be signaled that way."}}, {"@type": "Question", "name": "Where does the word alarm come from?", "acceptedAnswer": {"@type": "Answer", "text": "Probably from the Italian all'arme, \"to arms!\", by way of French; the editors of a major Italian etymological dictionary doubt the Italian route."}}, {"@type": "Question", "name": "Do fire departments respond to every automatic fire alarm?", "acceptedAnswer": {"@type": "Answer", "text": "Not everywhere. Since October 29, 2024, London Fire Brigade skips most daytime automatic alarms in non-residential buildings unless someone reports a fire, but always attends homes and other places where people sleep."}}]}</script><style>@font-face{font-family:'Alfa Slab One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/alfa-slab-one-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Alarm: red enamel and brass on a night street - a slab-serif box sign, a telegraph register tape and a bell. The hub's instrument is a pull box that taps out its number. */
+:root{
+  color-scheme:light;
+  --bg:#f2ede4; --paper:#faf7f1; --paper2:#e4dccd; --ink:#16110e; --muted:#5e5348; --line:rgba(22,17,14,.17); --beam:#c4161c; --beam-ink:#ffffff; --red:#c4161c; --blue:#8a5f10; --link:#a3121a; --hl:#ffd9a8; --glow:rgba(0,0,0,0); --case:#1a1110; --case2:#2a1a17; --etch:#cdbfb2;
+  --f-display:"Alfa Slab One","Rockwell","Roboto Slab",Georgia,serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#110d0c; --paper:#1b1614; --paper2:#271f1c; --ink:#f2ebe3; --muted:#a99c90; --line:rgba(242,235,227,.14); --beam:#ff4b3e; --beam-ink:#160b09; --red:#ff4b3e; --blue:#e0b25a; --link:#ff8a7a; --hl:#4b1d14; --glow:rgba(0,0,0,0); --case:#0b0807; --case2:#161110; --etch:#c2b4a8}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#110d0c; --paper:#1b1614; --paper2:#271f1c; --ink:#f2ebe3; --muted:#a99c90; --line:rgba(242,235,227,.14); --beam:#ff4b3e; --beam-ink:#160b09; --red:#ff4b3e; --blue:#e0b25a; --link:#ff8a7a; --hl:#4b1d14; --glow:rgba(0,0,0,0); --case:#0b0807; --case2:#161110; --etch:#c2b4a8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3rem,10vw,6.8rem)/.9 var(--f-display);letter-spacing:.01em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.pbox{max-width:24rem;width:100%;margin:0 auto;display:grid;gap:.9rem}
+.pb-body{position:relative;background:linear-gradient(100deg,#9d0f14,#d21d22 38%,#b3141a 70%,#8a0c11);border-radius:48% 48% 10px 10px / 26% 26% 10px 10px;padding:3.4rem 1.6rem 1.8rem;box-shadow:inset 0 -6px 0 rgba(0,0,0,.25),inset 0 2px 0 rgba(255,255,255,.18),0 22px 40px rgba(0,0,0,.35);color:#fff4e8}
+.pb-lamp{position:absolute;top:1.1rem;left:50%;width:1.3rem;height:1.3rem;margin-left:-.65rem;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe9b0,#e0a52a 60%,#8a5f10);box-shadow:0 0 0 3px #6e0a0e}
+.pb-lamp.on{background:radial-gradient(circle at 40% 35%,#fffbe8,#ffd34d 55%,#ff9f1a);box-shadow:0 0 0 3px #6e0a0e,0 0 26px 8px rgba(255,200,60,.75)}
+.pb-sign{font:400 clamp(1.5rem,5vw,2rem)/1 var(--f-display);text-transform:uppercase;letter-spacing:.04em;text-align:center;margin:0 0 1.2rem;color:#fff4e8;text-shadow:0 2px 0 rgba(0,0,0,.3)}
+.pb-door{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.7rem;background:#f2ede4;color:#16110e;border-radius:6px;padding:1rem;box-shadow:inset 0 0 0 3px #c9a24a,inset 0 0 0 5px #8a5f10}
+.pb-no{font:600 .72rem/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase}
+#pb-n{font:400 2rem/1 var(--f-display);width:100%;min-width:0;background:transparent;border:0;border-bottom:2px solid #16110e;color:#16110e;padding:.1rem 0;letter-spacing:.12em}
+.pb-hook{grid-column:1/-1;font:400 1.3rem/1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;background:linear-gradient(#e8c062,#b8862b);color:#2a1a08;border:0;border-radius:4px;padding:.95rem 1rem;cursor:pointer;box-shadow:0 4px 0 #6b4a10;transition:transform .12s ease,box-shadow .12s ease;min-height:3rem}
+.pb-hook:active,.pb-hook.down{transform:translateY(4px);box-shadow:0 0 0 #6b4a10}
+.pb-hook:disabled{cursor:default;opacity:.85}
+.pb-tape{background:#f7f1e3;border:1px solid rgba(22,17,14,.25);border-radius:3px;height:2.6rem;overflow:hidden;position:relative;box-shadow:inset 0 1px 3px rgba(0,0,0,.15)}
+.pb-tape::before{content:"";position:absolute;inset:50% 0 auto;border-top:1px dashed rgba(22,17,14,.2)}
+#pb-marks{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);display:flex;align-items:center;white-space:nowrap;transition:transform .2s linear}
+#pb-marks i{display:inline-block;width:.32rem;height:1.1rem;background:#16110e;border-radius:1px;margin-right:.32rem}
+#pb-marks b{display:inline-block;width:1.4rem}#pb-marks u{display:inline-block;width:3rem}
+.pb-read{font:600 .78rem/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:center;margin:0}
+@media (prefers-reduced-motion:reduce){.pb-hook,#pb-marks{transition:none}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.5rem,3.8vw,2.5rem)/1.12 var(--f-display);text-transform:none;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.3rem/1.15 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:repeating-linear-gradient(90deg,var(--beam) 0 5px,transparent 5px 11px,var(--beam) 11px 16px,transparent 16px 40px);background-repeat:no-repeat;background-size:100% 2px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Alarm</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/" aria-current=page class=on><span class="tn">01</span><span class="tt">How an alarm becomes a response</span><span class="td">9 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">From watchmen to the telegraph</span><span class="td">10 min</span></a></li><li><a href="/boxes/"><span class="tn">03</span><span class="tt">The street alarm box</span><span class="td">12 min</span></a></li><li><a href="/dispatch/"><span class="tn">04</span><span class="tt">Inside the dispatch center</span><span class="td">9 min</span></a></li><li><a href="/sirens/"><span class="tn">05</span><span class="tt">Outdoor warning sirens</span><span class="td">13 min</span></a></li><li><a href="/broadcast/"><span class="tn">06</span><span class="tt">Emergency broadcasts on radio and TV</span><span class="td">9 min</span></a></li><li><a href="/numbers/"><span class="tn">07</span><span class="tt">Emergency numbers</span><span class="td">11 min</span></a></li><li><a href="/phones/"><span class="tn">08</span><span class="tt">Alerts on your phone</span><span class="td">9 min</span></a></li><li><a href="/false/"><span class="tn">09</span><span class="tt">False alarms and failures</span><span class="td">12 min</span></a></li><li><a href="/next/"><span class="tn">10</span><span class="tt">What comes next</span><span class="td">8 min</span></a></li><li><a href="/cities/"><span class="tn">DB</span><span class="tt">Street box cities</span><span class="td"></span></a></li><li><a href="/tests/"><span class="tn">DB</span><span class="tt">Siren tests</span><span class="td"></span></a></li><li><a href="/codes/"><span class="tn">DB</span><span class="tt">Emergency numbers</span><span class="td"></span></a></li><li><a href="/moments/"><span class="tn">DB</span><span class="tt">Alert moments</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">01</span> · about 9 min · updated December 2026</p>
+<h1>How an alarm becomes a response</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-happens-between-noticing-an-emergency-and-help-arriving">What happens between noticing an emergency and help arriving?</a></li><li><a href="#where-does-the-word-alarm-come-from">Where does the word "alarm" come from?</a></li><li><a href="#why-does-alarm-mean-both-the-warning-and-the-call-out">Why does "alarm" mean both the warning and the call-out?</a></li><li><a href="#what-is-the-difference-between-a-street-box-a-building-alarm-and-an-em">What is the difference between a street box, a building alarm and an emergency alert?</a></li><li><a href="#does-someone-check-an-alarm-before-help-is-sent">Does someone check an alarm before help is sent?</a></li><li><a href="#what-does-a-three-alarm-fire-mean">What does a "three-alarm fire" mean?</a></li><li><a href="#why-do-alarm-numbers-mean-different-things-in-different-places">Why do alarm numbers mean different things in different places?</a></li><li><a href="#why-does-detection-matter-so-much">Why does detection matter so much?</a></li><li><a href="#who-decides-to-warn-a-whole-city">Who decides to warn a whole city?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> An alarm is a relay race: someone or something notices trouble, reports it, a person or a rule decides whether it is real, and a dispatcher sends the right crews. The same word covers the warning, the call for help and the size of the response, which is why "a three-alarm fire" means more trucks in one city than in another. Street boxes, building alarms and mass warnings to whole regions are three different routes into the same chain.</p>
+<h3 id="what-happens-between-noticing-an-emergency-and-help-arriving">What happens between noticing an emergency and help arriving?<a class="anchor" href="#what-happens-between-noticing-an-emergency-and-help-arriving" aria-label="Link to this">#</a></h3>
+<p>Six handoffs, most of them invisible to the person who raised the alarm. The patent for the first city fire alarm telegraph already laid out the skeleton in 1857: a signal from a street station, a central office that reads it, and a public alarm that sends firemen "by the nearest route."<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> A modern 911 center runs the same relay with more steps written down.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What happens</th>
+<th>Who usually does it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Detect</td>
+<td>Smoke, a crash, a scream or a sensor reading gets noticed</td>
+<td>A person or a detector</td>
+</tr>
+<tr>
+<td>Report</td>
+<td>The news reaches someone who can act: a phone call, a street box, a monitoring signal</td>
+<td>The caller, the box, the building's alarm panel</td>
+</tr>
+<tr>
+<td>Verify</td>
+<td>Someone checks whether it is real and where it is</td>
+<td>Call taker, monitoring company, sometimes a guard on site</td>
+</tr>
+<tr>
+<td>Alert</td>
+<td>Crews are told; in Chicago from 1877, the signal dropped the harness over the horses and rang the gong<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></td>
+<td>Dispatcher, alerting system</td>
+</tr>
+<tr>
+<td>Dispatch</td>
+<td>A set list of units is assigned and sent</td>
+<td>Dispatcher using computer-aided dispatch</td>
+</tr>
+<tr>
+<td>Respond</td>
+<td>Units travel, arrive, and call for more if needed</td>
+<td>Fire, police, ambulance crews</td>
+</tr>
+</tbody>
+</table>
+<p>In Seattle, "9-1-1 Call Takers evaluate all incoming calls to determine what type of response is required," then enter the call into a computer-aided dispatch (CAD) system that routes it to the right police sector.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> Fire and medical calls are conferenced with the fire department and Medic One, which handle deployment and the medical instructions a caller gets before help arrives.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> A radio dispatcher is alerted the moment the call lands, sends available units and stays in touch with them in the field.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> Call takers there also have interpreters on hand, and deaf and hard-of-hearing callers can text 911.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> The vocabulary of that room gets its own chapter, <a href="/dispatch/">inside the dispatch center</a>.</p>
+<h3 id="where-does-the-word-alarm-come-from">Where does the word "alarm" come from?<a class="anchor" href="#where-does-the-word-alarm-come-from" aria-label="Link to this">#</a></h3>
+<p>It began as a shout to grab weapons. Merriam-Webster traces the noun to Middle French <em>alarme</em>, probably from the Italian <em>all'arme</em>, "to arms!", and ultimately from Latin <em>arma</em>, weapons.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The editors of a major Italian etymological dictionary doubt the Italian route, because French records of the word predate the era of heavy Italian influence on French military words.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The noun dates to the 15th century; the verb, in the sense of striking someone with fear, to 1586.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The old call-to-arms sense survives in the spelling <em>alarum</em>, now archaic.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup></p>
+<p>A close cousin is <em>tocsin</em>, an alarm bell or the ringing of one.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> It comes through Middle French from Old Occitan <em>tocasenh</em>, built from a verb meaning to ring a bell and the Latin <em>signum</em>, a sign.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> Its first known use in English is also 1586, and for a long time it meant church bells rung to alert villagers to important events, attacks among them.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<h3 id="why-does-alarm-mean-both-the-warning-and-the-call-out">Why does "alarm" mean both the warning and the call-out?<a class="anchor" href="#why-does-alarm-mean-both-the-warning-and-the-call-out" aria-label="Link to this">#</a></h3>
+<p>Because the word has collected meanings for centuries: a call to arms, a signal such as a loud noise or flashing light, the device that makes the signal, and the sudden fear itself.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> Fire services added one more layer: an alarm is also a unit of response. San Diego Fire-Rescue defines a First Alarm as the "Specified amount of equipment and staff needed to extinguish a normal size fire or incident."<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> For a house fire there, that is four engines, one truck and two battalion chiefs.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> The same department keeps a "Still Alarm" for the small stuff: a "Single fire unit response such as electrical short, fence fire, or wires down."<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>The telegraph era fused the meanings. In the 1857 patent, the alarm circuits ran to belfries and bell towers that gave "a public alarm," while the signal came from the box on the street.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> When the bells struck a district number, the alarm was both the noise and the order to go.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="what-is-the-difference-between-a-street-box-a-building-alarm-and-an-em">What is the difference between a street box, a building alarm and an emergency alert?<a class="anchor" href="#what-is-the-difference-between-a-street-box-a-building-alarm-and-an-em" aria-label="Link to this">#</a></h3>
+<p>They are separate routes into the system, under separate rules.</p>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>What it is</th>
+<th>Who it reaches</th>
+<th>Example rules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Public alarm box</td>
+<td>A box on the street or in a building lobby wired or radioed straight to the fire department</td>
+<td>The city's fire alarm office</td>
+<td>NFPA 72, Chapter 27, "Public Emergency Alarm Reporting Systems"<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></td>
+</tr>
+<tr>
+<td>Private building alarm</td>
+<td>Detectors and pull stations in one building, usually watched by a monitoring company</td>
+<td>A supervising station, which then calls the public safety center</td>
+<td>NFPA 72, Chapter 26, "Supervising Station Alarm Systems"<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></td>
+</tr>
+<tr>
+<td>Mass warning</td>
+<td>One message pushed to everyone in an area</td>
+<td>Phones, radio and TV, weather radios</td>
+<td>In the US, FEMA's IPAWS<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The public systems "consist of alarm boxes and alarm processing equipment that communicate on a wired or wireless network(s)."<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> Some sit indoors, as a master box in a building's lobby.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> By 2018 these municipal networks were found mainly in New England, with a few still working in San Francisco and on US Navy facilities.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> How those boxes work, and where they still stand, is in <a href="/boxes/">the street box chapter</a>.</p>
+<p>Mass warning runs the other way: from the authorities to the public. FEMA calls its Integrated Public Alert and Warning System "FEMA's national system for local alerting," with three pathways: Wireless Emergency Alerts to phones, the Emergency Alert System on radio and TV, and NOAA Weather Radio.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup> It was set up in 2006 by Executive Order 13407, and more than 1,800 federal, state, local, tribal and territorial authorities use it.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup></p>
+<h3 id="does-someone-check-an-alarm-before-help-is-sent">Does someone check an alarm before help is sent?<a class="anchor" href="#does-someone-check-an-alarm-before-help-is-sent" aria-label="Link to this">#</a></h3>
+<p>Often, yes, and for automatic alarms it is increasingly the rule, because they go off far more often than fires start.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>Under "verified response," a burglar-alarm monitoring company has to confirm an alarm is real before calling the police, usually by sending private security or checking video; holdup, duress and panic alarms are exempt.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> Salt Lake City adopted it in 2000, and cities that switched saw alarm calls drop "typically around 90 percent."<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> Salt Lake City gained the equivalent of five full-time officers.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup></p>
+<p>Fire services face the same arithmetic. In London, false alarms make up 40 percent of the calls the Brigade receives, and fewer than 1 percent of automatic fire alarms signal a real fire.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> From April 2023 to March 2024 it attended around 52,000 false alarms from automatic systems.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> Since October 29, 2024, it no longer goes to automatic alarms in most non-residential buildings, such as offices and industrial estates, between 7 a.m. and 8:30 p.m. unless someone calls to report a fire.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> Homes, schools, nurseries, hospitals, care homes and listed heritage sites are always attended, and so is every building at night.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> Assistant Commissioner Craig Carter drew the line: "We will always attend an emergency and will continue to attend an alarm at any premises where people sleep."<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>None of this applies to a person who sees a fire. If there is smoke or flame, call the local emergency number. A human report turns a "maybe" into a dispatch.</p>
+<h3 id="what-does-a-three-alarm-fire-mean">What does a "three-alarm fire" mean?<a class="anchor" href="#what-does-a-three-alarm-fire-mean" aria-label="Link to this">#</a></h3>
+<p>It means the fire needed three times the first wave of help, roughly. In San Diego, a Second Alarm adds "another complement of First Alarm equipment" to the initial response, and a Third Alarm adds one more complement on top.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> In Rochester, New Hampshire, "A two-alarm fire requires assistance from other departments for a couple more pumpers and ladder trucks," some to the scene and some to cover empty stations; five alarms is that department's largest response.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup></p>
+<p>New York counts on a bigger scale. In 2006, the FDNY's dispatch ladder looked like this:<sup class="fn"><a href="#src-13" data-n="13">13</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>FDNY level (2006)</th>
+<th>Units</th>
+<th>Firefighters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All-hands</td>
+<td>12</td>
+<td>not given</td>
+</tr>
+<tr>
+<td>2nd alarm</td>
+<td>25</td>
+<td>106</td>
+</tr>
+<tr>
+<td>3rd alarm</td>
+<td>33</td>
+<td>138</td>
+</tr>
+<tr>
+<td>4th alarm</td>
+<td>39</td>
+<td>168</td>
+</tr>
+<tr>
+<td>5th alarm</td>
+<td>44</td>
+<td>198</td>
+</tr>
+</tbody>
+</table>
+<p>The FDNY skips the "one-alarm" label altogether; 12 units on an "all-hands" fire sits just below two alarms.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> Most other cities send three or four units to a one-alarm fire and add a few more per alarm.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> A "unit" can be an engine, a ladder truck or a chief's car, which firefighters call a "buggy."<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> A Brooklyn fire on May 2, 2006, started at eight alarms, reached 10 by evening and was down to two the next morning.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup></p>
+<h3 id="why-do-alarm-numbers-mean-different-things-in-different-places">Why do alarm numbers mean different things in different places?<a class="anchor" href="#why-do-alarm-numbers-mean-different-things-in-different-places" aria-label="Link to this">#</a></h3>
+<p>Because each department wrote its own response plan, and many of the labels are fossils of the telegraph. There is "no simple relationship" between the number of alarms and the number of firefighters, and the meaning varies from department to department.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> Chicago grades big fires as "2-11," "3-11" and "4-11," names that probably come from its original telegraph codes.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> In old New York, four rings and then another four signaled an especially big blaze, hence the "four-alarm fire."<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> Box numbers were built for the same machinery and never contain a zero, because a zero could not be rung on a gong.<sup class="fn"><a href="#src-14" data-n="14">14</a></sup></p>
+<p>Other countries skip the alarm count and give the hardware. London Fire Brigade reports incidents by engines and crew: "Four fire engines and around 25 firefighters tackled a flat fire" in Orpington on December 11, 2026, and six engines with around 40 firefighters handled a bus garage fire in Mitcham the next day.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup> For scale, the Brigade runs 155 fire engines from 102 fire stations, plus a fireboat.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup> Fire and Rescue NSW in Australia counts the same way: "Approximately 10 fire trucks and 40 firefighters contained a factory roof fire" in Ingleburn, Sydney, in February 2025.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> "Six fire engines" in London and "two alarms" in a small New England town might describe about the same amount of help, or nothing like it.</p>
+<h3 id="why-does-detection-matter-so-much">Why does detection matter so much?<a class="anchor" href="#why-does-detection-matter-so-much" aria-label="Link to this">#</a></h3>
+<p>Because every later step waits on the first one. In US home fires from 2005 to 2009, roughly two-thirds of deaths happened in homes without working smoke alarms, and in 38 percent of deaths no smoke alarm was present at all.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup> The death rate per 100 reported fires was twice as high in homes without a working smoke alarm.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup></p>
+<p>The NFPA's newer figures point the same way. Working smoke alarms cut the risk of dying in a home fire by 60 percent, and most home fire deaths still happen in homes with no alarm or none that works.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup></p>
+<p>The street box was the 19th-century fix for the same gap, between noticing and reporting. Boston's plan put boxes no more than 100 rods apart, so no house was more than 50 rods from one.<sup class="fn"><a href="#src-20" data-n="20">20</a></sup></p>
+<h3 id="who-decides-to-warn-a-whole-city">Who decides to warn a whole city?<a class="anchor" href="#who-decides-to-warn-a-whole-city" aria-label="Link to this">#</a></h3>
+<p>An "alerting authority": in FEMA's words, "a jurisdiction with the designated authority to alert and warn the public."<sup class="fn"><a href="#src-8" data-n="8">8</a></sup> In the US those authorities write their own messages, and FEMA's IPAWS checks that each one is authentic before sending it down the pathways.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> Wireless alerts are aimed at phones by location and still get through when cell networks are overloaded.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> The old chain runs backward here: instead of one person reporting to the city, the city reports to everyone at once. The machinery behind it, from sirens to cell broadcast, runs through the <a href="/sirens/">siren</a>, <a href="/broadcast/">broadcast</a> and <a href="/phones/">phone alert</a> chapters.</p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What does a three-alarm fire mean?</dt><dd>Each alarm adds another full first-alarm package of engines, trucks and crews. What that means in numbers depends on the department: in 2006 an FDNY third alarm meant 33 units and 138 firefighters.</dd><dt>What is a still alarm?</dt><dd>A single-unit response to a small problem such as an electrical short, a fence fire or wires down.</dd><dt>Why don&#x27;t fire alarm box numbers have zeros?</dt><dd>Box numbers were rung out on gongs in firehouses, and a zero could not be signaled that way.</dd><dt>Where does the word alarm come from?</dt><dd>Probably from the Italian all&#x27;arme, &quot;to arms!&quot;, by way of French; the editors of a major Italian etymological dictionary doubt the Italian route.</dd><dt>Do fire departments respond to every automatic fire alarm?</dt><dd>Not everywhere. Since October 29, 2024, London Fire Brigade skips most daytime automatic alarms in non-residential buildings unless someone reports a fire, but always attends homes and other places where people sleep.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=alarm.cold.fyi%20-%20basics">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><span></span><a class="nx" href="/history/"><span>Next</span>From watchmen to the telegraph</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://patents.google.com/patent/US17355" rel="noopener" target="_blank">Google Patents: US17355A - Improvement in electric magnetic fire-alarm telegraphs for cities</a></li><li id="src-2" value="2"><a href="https://seattle.gov/care/9-1-1-communications-center/how-9-1-1-works" rel="noopener" target="_blank">City of Seattle CARE Department: How 9-1-1 Works</a></li><li id="src-3" value="3"><a href="https://www.chipublib.org/blogs/post/technology-that-changed-chicago-calling-911-1860-1877/" rel="noopener" target="_blank">Chicago Public Library: Calling 911, 1860-1877: Technology That Changed Chicago</a></li><li id="src-4" value="4"><a href="https://www.merriam-webster.com/dictionary/alarm" rel="noopener" target="_blank">Merriam-Webster: Alarm Definition &amp; Meaning</a></li><li id="src-5" value="5"><a href="https://www.merriam-webster.com/dictionary/tocsin" rel="noopener" target="_blank">Merriam-Webster: Tocsin Definition &amp; Meaning</a></li><li id="src-6" value="6"><a href="https://www.sandiego.gov/fire/about/fireterms" rel="noopener" target="_blank">City of San Diego Fire-Rescue Department: Fire Suppression Terms</a></li><li id="src-7" value="7"><a href="https://www.securitysales.com/columns/psa-public-emergency-alarm-systems/" rel="noopener" target="_blank">Security Sales &amp; Integration (Shane Clary, May 2, 2018): A PSA on Public Emergency Alarm Systems</a></li><li id="src-8" value="8"><a href="https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/faqs" rel="noopener" target="_blank">FEMA: Frequently Asked Questions About IPAWS</a></li><li id="src-9" value="9"><a href="https://www.fema.gov/node/480355" rel="noopener" target="_blank">FEMA: Integrated Public Alert &amp; Warning System</a></li><li id="src-10" value="10"><a href="https://www.london-fire.gov.uk/news/2024-news/october/keeping-communities-safe-london-fire-brigade-introduces-new-policy-which-aims-to-reduce-attendance-at-false-alarms/" rel="noopener" target="_blank">London Fire Brigade: Keeping communities safe - London Fire Brigade introduces new policy which aims to reduce attendance at false alarms</a></li><li id="src-11" value="11"><a href="https://popcenter.asu.edu/problems/false_alarms/4" rel="noopener" target="_blank">ASU Center for Problem-Oriented Policing: False Burglar Alarms - Responses</a></li><li id="src-12" value="12"><a href="https://www.rochesternh.gov/fire-department/faq/what-is-a-2-alarm-fire-vs-a-5-alarm-fire" rel="noopener" target="_blank">City of Rochester NH: What is a 2-alarm fire vs. a 5-alarm fire?</a></li><li id="src-13" value="13"><a href="https://www.slate.com/articles/news_and_politics/explainer/2006/05/how_big_is_a_10alarm_fire.html" rel="noopener" target="_blank">Slate (Daniel Engber, May 4, 2006): How Big Is a 10-Alarm Fire?</a></li><li id="src-14" value="14"><a href="https://www.ffam.org/early-american-fire-alarm-systems/" rel="noopener" target="_blank">Fire Fighters Association of Missouri (David Hedrick): Early American Fire Alarm Systems</a></li><li id="src-15" value="15"><a href="https://www.london-fire.gov.uk/incidents/?page=1" rel="noopener" target="_blank">London Fire Brigade: Incidents</a></li><li id="src-16" value="16"><a href="https://www.london-fire.gov.uk/about-us/what-we-do/respond-to-emergencies" rel="noopener" target="_blank">London Fire Brigade: Respond to emergencies</a></li><li id="src-17" value="17"><a href="https://www.fire.nsw.gov.au/media/news/2025/20250220-major-factory-fire-and-multiple-blazes-contained-overnight" rel="noopener" target="_blank">Fire and Rescue NSW: Major factory fire and multiple blazes contained overnight (February 20, 2025)</a></li><li id="src-18" value="18"><a href="https://portal.ct.gov/cfpc/_old/state-fire-administrator/general/smoke-alarms-in-us-home-fires" rel="noopener" target="_blank">Connecticut Commission on Fire Prevention and Control: Smoke Alarms in U.S. Home Fires</a></li><li id="src-19" value="19"><a href="https://www.firehouse.com/community-risk/community-risk-reduction/press-release/55142736/nfpa-national-fire-protection-association-latest-us-smoke-alarm-data-reinforces-critical-importance-of-fire-prevention-week" rel="noopener" target="_blank">NFPA press release via Firehouse: Latest U.S. Smoke Alarm Data Reinforces Critical Importance of Fire Prevention Week (September 25, 2024)</a></li><li id="src-20" value="20"><a href="https://bostonfirehistory.org/wp-content/uploads/sites/51/2019/12/onthemunicipaltelegraph-1852.pdf" rel="noopener" target="_blank">Boston Fire Historical Society: On the Municipal Electric Telegraph (W. F. Channing, 1852)</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">Go find one</p><ul class="sis"><li><a href="https://alarmclub.boston/">Alarm Club</a> <span>- a free scavenger hunt across Boston's historic Gamewell fire alarm boxes, from Third Polar Arch</span></li></ul><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any government, agency, fire department or company named here. General information. In an emergency, call your local emergency number. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 254 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=alarm.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("alarm-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["ci", "#cities"], ["te", "#tests"], ["co", "#codes"], ["mo", "#moments"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the pull box: pull the hook and it taps its number, round by round, onto the register tape */
+  var pb = $("pbox");
+  if (pb) {
+    var inp = $("pb-n"), hook = $("pb-pull"), marks = $("pb-marks"), read = $("pb-read"), lamp = $("pb-lamp"), ac = null, timers = [];
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function num() { var v = (inp.value || "").replace(/\D/g, "").slice(0, 4); return v || "1212"; }
+    inp.addEventListener("input", function () { inp.value = inp.value.replace(/\D/g, "").slice(0, 4); if (!hook.disabled) read.textContent = "Box " + num(); });
+    function bell() {
+      try {
+        if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)();
+        var t = ac.currentTime, out = ac.createGain(); out.gain.value = .22; out.connect(ac.destination);
+        [[1, 1], [2.76, .45], [5.4, .22], [8.9, .1]].forEach(function (p) {
+          var o = ac.createOscillator(), g = ac.createGain();
+          o.type = "sine"; o.frequency.value = 610 * p[0];
+          g.gain.setValueAtTime(p[1], t); g.gain.exponentialRampToValueAtTime(.0008, t + 1.6 / p[0] + .25);
+          o.connect(g); g.connect(out); o.start(t); o.stop(t + 2);
+        });
+      } catch (e) {}
+    }
+    function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
+    function put(tag) { marks.appendChild(document.createElement(tag)); var w = marks.scrollWidth, box = marks.parentNode.clientWidth - 24; marks.style.transform = "translate(" + Math.min(0, box - w) + "px,-50%)"; }
+    hook.addEventListener("click", function () {
+      var n = num(), t = 0, ROUNDS = 3;
+      timers.forEach(clearTimeout); timers = [];
+      marks.innerHTML = ""; marks.style.transform = "translate(0,-50%)";
+      hook.disabled = true; inp.disabled = true; hook.classList.add("down");
+      for (var r = 0; r < ROUNDS; r++) {
+        (function (r) { at(t, function () { read.textContent = "Box " + n + " - round " + (r + 1) + " of " + ROUNDS; }); })(r);
+        n.split("").forEach(function (ch, k) {
+          var taps = ch === "0" ? 10 : +ch;
+          for (var q = 0; q < taps; q++) {
+            at(t, function () { bell(); put("i"); if (!still) { lamp.classList.add("on"); setTimeout(function () { lamp.classList.remove("on"); }, 140); } });
+            t += 330;
+          }
+          if (k < n.length - 1) { at(t, function () { put("b"); }); t += 750; }
+        });
+        if (r < ROUNDS - 1) { at(t, function () { put("u"); }); t += 1500; }
+      }
+      at(t + 300, function () { read.textContent = "Box " + n + " - received"; hook.disabled = false; inp.disabled = false; hook.classList.remove("down"); });
+    });
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

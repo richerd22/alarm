@@ -1,0 +1,65 @@
+[
+ {
+  "date": "2000",
+  "label": "Salt Lake City adopts verified response",
+  "detail": "Police began requiring visual verification of burglar alarms before responding.",
+  "source_url": "https://popcenter.asu.edu/sites/default/files/problems/PDFs/false_alarms_2nded.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-01-13",
+  "label": "Hawaii false missile alert",
+  "detail": "A ballistic missile warning went statewide by mistake; the correction took 38 minutes.",
+  "source_url": "https://transition.fcc.gov/Daily_Releases/Daily_Business/2018/db0410/DOC-350119A1.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-11-15",
+  "label": "Satellite SOS on iPhone",
+  "detail": "Apple launched Emergency SOS via satellite in the US and Canada.",
+  "source_url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-02-06",
+  "label": "Turkey earthquake alert shortfall",
+  "detail": "Google's Android system sent 469 Take Action alerts when up to 10 million people could have received one.",
+  "source_url": "https://www.euronews.com/2025/07/28/google-admits-earthquake-alert-system-failed-to-warn-most-users-before-2023-turkey-quake",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-07-01",
+  "label": "Scotland changes alarm response",
+  "detail": "Crews stopped attending automatic alarms at workplaces unless a fire was confirmed.",
+  "source_url": "https://www.firescotland.gov.uk/news/fire-crews-see-reduction-of-52-false-alarm-call-outs-every-day",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-08-08",
+  "label": "Lahaina fire",
+  "detail": "Officials did not sound the sirens; only two of five coastal sirens were operable.",
+  "source_url": "https://www.hawaiipublicradio.org/local-news/2024-09-13/attorney-general-report-lahaina-wildfire-investigation",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-07-18",
+  "label": "FCC adopts NG911 rules",
+  "detail": "Carriers must deliver 911 traffic in IP format within six months or a year of a valid request.",
+  "source_url": "https://www.federalregister.gov/documents/2024/09/24/2024-18603/facilitating-implementation-of-next-generation-911-services-ng911-location-based-routing-for",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-01-09",
+  "label": "Los Angeles County alert error",
+  "detail": "An emergency alert reached nearly 10 million residents instead of the intended area.",
+  "source_url": "https://lacounty.gov/2025/01/10/los-angeles-county-moves-to-immediately-address-emergency-alert-problems-and-implement-solutions/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-06-09",
+  "label": "Netherlands plans new sirens",
+  "detail": "The Dutch cabinet announced a new national siren network to complement NL-Alert.",
+  "source_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/09/kabinet-komt-met-nieuw-sirenenetwerk",
+  "era": "2000-now"
+ }
+]

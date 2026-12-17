@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do Dutch sirens go off on the first Monday of the month?",
+  "a": "It is the monthly test: at 12 noon on the first Monday the sirens sound for 1 minute and 26 seconds without a break. Tests are skipped on public holidays and on Remembrance Day, May 4.",
+  "section": "sirens"
+ },
+ {
+  "q": "What is the difference between a steady and a wailing siren?",
+  "a": "In the old US civil defense code a steady tone meant turn on the radio or TV, and a wavering wail meant an attack had been detected. Many places now set their own meanings, so local rules decide.",
+  "section": "sirens"
+ },
+ {
+  "q": "When is the Swiss siren test?",
+  "a": "Every year on the first Wednesday in February, with the general alarm at 13:30. Areas below dams also test the water alarm that afternoon.",
+  "section": "sirens"
+ },
+ {
+  "q": "Are tornado sirens supposed to be heard indoors?",
+  "a": "No. The National Weather Service says outdoor sirens are designed only to alert people outside; indoors, people should rely on NOAA Weather Radio or local media.",
+  "section": "sirens"
+ },
+ {
+  "q": "What was CONELRAD?",
+  "a": "The US emergency radio plan from 1951 to 1963. In an attack normal stations would go silent and civil defense news would go out on 640 and 1240 kHz, marked on radio dials with small CD triangles.",
+  "section": "broadcast"
+ },
+ {
+  "q": "What happened in the 1971 Emergency Broadcast System false alarm?",
+  "a": "On February 20, 1971, the National Warning Center sent a real emergency message instead of a weekly test after the wrong tape was used. Some stations went off the air before it was cancelled.",
+  "section": "broadcast"
+ },
+ {
+  "q": "What is the sound at the start of an Emergency Alert System message?",
+  "a": "Bursts of digital header data that receiving equipment reads, followed by the attention signal, two tones of 853 Hz and 960 Hz played together.",
+  "section": "broadcast"
+ },
+ {
+  "q": "When was the first nationwide EAS test?",
+  "a": "November 9, 2011. About 83 percent of broadcasters and 73 percent of cable operators received it successfully, and the FCC recommended several fixes.",
+  "section": "broadcast"
+ }
+]

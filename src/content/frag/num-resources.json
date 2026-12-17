@@ -1,0 +1,32 @@
+[
+ {
+  "title": "999 and 112: the UK's national emergency numbers",
+  "url": "https://gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+  "why": "Current UK call volumes, service split and how calls are handled."
+ },
+ {
+  "title": "112 - the EU's emergency phone number",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/112",
+  "why": "The European Commission's hub for 112, eCall and accessibility rules."
+ },
+ {
+  "title": "National 911 Annual Report: 2021 Data",
+  "url": "https://www.911.gov/assets/2021-911-Profile-Database-Report_FINAL.pdf",
+  "why": "State-reported counts of US 911 calls, texts, PSAPs and NG911 progress."
+ },
+ {
+  "title": "Wireless Emergency Alerts (FCC)",
+  "url": "https://www.fcc.gov/sites/default/files/Wireless_Emergency_Alerts_wea.pdf",
+  "why": "Plain explanation of US alert types, blocking and cost."
+ },
+ {
+  "title": "BEREC Guidelines on public warning systems",
+  "url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2019/12/BoR_%2819%29_255_BEREC_Guidelines_on_PWS_publish.pdf",
+  "why": "A side-by-side comparison of cell broadcast and location-based SMS."
+ },
+ {
+  "title": "The Birth Story of the Earthquake Early Warning Chime",
+  "url": "https://www.jas-audio.or.jp/journal-pdf/2013/03/201303_004-010.pdf",
+  "why": "The designer of Japan's warning chime explains how it was made (Japanese)."
+ }
+]

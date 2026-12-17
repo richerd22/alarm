@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alarm.cold.fyi/sitemap.xml

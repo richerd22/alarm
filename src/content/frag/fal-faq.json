@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Are most fire alarm callouts real fires?",
+  "a": "No. In England in the year ending March 2025, about 41 percent of all fire service incidents were fire false alarms, and 70 percent of those were set off by the alarm equipment itself.",
+  "section": "false"
+ },
+ {
+  "q": "Why did Hawaii send a false missile alert in 2018?",
+  "a": "The drill recording included the words 'this is not a drill,' and the officer who sent the alert said they believed the threat was real. The FCC found no procedure stopped one person from sending it, and its final report blamed 'a combination of human error and inadequate safeguards.'",
+  "section": "false"
+ },
+ {
+  "q": "How long did the Hawaii correction take?",
+  "a": "38 minutes. The alert went out at 8:07 a.m. and the correction through the alert system at 8:45 a.m.",
+  "section": "false"
+ },
+ {
+  "q": "Why didn't sirens sound in Lahaina?",
+  "a": "Officials did not use the siren network, and only two of the five coastal sirens were operable at the time, the state attorney general's review found.",
+  "section": "false"
+ },
+ {
+  "q": "What is alert fatigue?",
+  "a": "The concern that too many or irrelevant alerts lead people to ignore them or turn them off. In a RAND survey, one in six people said they had opted out of at least one type of US wireless alert.",
+  "section": "false"
+ },
+ {
+  "q": "Can I send a photo or video to 911?",
+  "a": "That is the goal of Next Generation 911, which the FCC says will support text, photos, videos and data. It depends on the local 911 authority and carriers completing the upgrade.",
+  "section": "next"
+ },
+ {
+  "q": "Will my care alarm work after the UK landline switch-off?",
+  "a": "It might not. Ofcom advises telling your provider before the switch so it can check the device; providers can pause the change until a safe solution is in place.",
+  "section": "next"
+ },
+ {
+  "q": "Why are countries building new sirens?",
+  "a": "Phone alerts depend on power and networks staying up. Germany funds new sirens with 8 million euros a year, and the Netherlands plans a new national network.",
+  "section": "next"
+ }
+]

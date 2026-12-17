@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How does a street fire alarm box work?",
+  "a": "A spring-driven code wheel inside the box opens and closes a normally closed telegraph circuit to send the box's number as pulses, several times over. The fire alarm office reads the number and sends the companies assigned to that location.",
+  "section": "boxes"
+ },
+ {
+  "q": "Do street fire alarm boxes still work?",
+  "a": "In some cities, yes. Boston, New York, San Francisco, Cambridge and Providence still keep street boxes in service, while many cities, from London and Tokyo to Chicago and Montreal, removed theirs decades ago.",
+  "section": "boxes"
+ },
+ {
+  "q": "Why does New York still have fire alarm boxes?",
+  "a": "A federal court has barred the city from removing them since 1996, after deaf New Yorkers sued under the Americans with Disabilities Act. The city's 2010 attempt to deactivate them was denied in 2011.",
+  "section": "boxes"
+ },
+ {
+  "q": "What is a master box?",
+  "a": "A city alarm box connected to a private building's fire alarm system, so an alarm inside the building is reported straight to the city's fire alarm or emergency communications office.",
+  "section": "boxes"
+ },
+ {
+  "q": "What does a second alarm mean?",
+  "a": "It is a request for the next preset package of fire companies beyond the first assignment. How many units that brings varies by department.",
+  "section": "dispatch"
+ },
+ {
+  "q": "What does 2-11 mean in Chicago?",
+  "a": "It is Chicago's name for an extra alarm above the initial box alarm, followed by 3-11, 4-11 and 5-11 for larger fires.",
+  "section": "dispatch"
+ },
+ {
+  "q": "What is a running card?",
+  "a": "A prewritten list of which fire companies respond to a given location on the first alarm and on each extra alarm. Computer-aided dispatch now does the same lookup automatically.",
+  "section": "dispatch"
+ },
+ {
+  "q": "What does make pumps mean?",
+  "a": "It is a London Fire Brigade message from an incident commander asking for a total number of fire engines at the scene, such as make pumps eight.",
+  "section": "dispatch"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "FEMA Outdoor Warning Systems Guide (CPG 1-17)",
+  "url": "https://www.doa.nc.gov/documents/files/outdoor-warning-systems-guide-cpg1-17/open",
+  "why": "The 1980 federal handbook that defined the alert and attack signals and how sirens should be tested."
+ },
+ {
+  "title": "NIST Technical Note 1950: Outdoor Siren Systems",
+  "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1950.pdf",
+  "why": "A 2017 review of siren hardware, coverage and how people actually respond."
+ },
+ {
+  "title": "Sedgwick County outdoor warning siren history",
+  "url": "https://sedgwickcounty.org/emergency-management/history/outdoor-warning-siren-history",
+  "why": "A dated local record of a network from air raid tests to tornado warnings."
+ },
+ {
+  "title": "Smithsonian Air & Space: Stay Tuned",
+  "url": "https://www.smithsonianmag.com/air-space-magazine/stay-tuned-129674970/",
+  "why": "A readable history of CONELRAD and its dial markings."
+ },
+ {
+  "title": "IEEE Milestone: Emergency Warning Code Signal Broadcasting System, 1985",
+  "url": "https://ethw.org/Milestones:Emergency_Warning_Code_Signal_Broadcasting_System,_1985",
+  "why": "How Japan built broadcasts that switch receivers on by themselves."
+ },
+ {
+  "title": "BABS: Siren test",
+  "url": "https://www.babs.admin.ch/en/siren-test",
+  "why": "Switzerland's annual test, its two signals and what to do when they sound for real."
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "date": "1851-06-20",
+  "label": "Berlin orders a fire telegraph",
+  "detail": "Siemens & Halske contracts with the Berlin police for a fire alarm telegraph with 37 reporting points in police and military offices.",
+  "source_url": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1974",
+  "label": "Tokyo's last public boxes go",
+  "detail": "Tokyo completes removal of its public street boxes, begun in 1972.",
+  "source_url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_69.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1977-01-01",
+  "label": "St. Louis retires its Gamewell system",
+  "detail": "St. Louis discontinues the fire alarm telegraph it put in service on February 22, 1858.",
+  "source_url": "https://www.stlouis-mo.gov/government/departments/public-safety/fire/brief-history-timeline.cfm",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1977-10",
+  "label": "Computer dispatch in Brooklyn",
+  "detail": "The FDNY's MICS computer-assisted dispatch system goes online around the clock.",
+  "source_url": "https://www.fireengineering.com/firefighting-equipment/computerized-dispatching-in-brooklyn/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1979",
+  "label": "Montreal's boxes come off the streets",
+  "detail": "Montreal removes its street alarm boxes, which had peaked at 2,850 in the 1970s.",
+  "source_url": "https://ville.montreal.qc.ca/memoiresdesmontrealais/boite-dappel-dincendie",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996-02",
+  "label": "Court bars New York box removal",
+  "detail": "A federal court certifies a class of deaf New Yorkers and enjoins removal of the street box system.",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1996-10-05",
+  "label": "Chicago retires the Sounder",
+  "detail": "Chicago's Main Fire Alarm Office moves into the 911 center and computer-aided dispatch replaces the telegraph.",
+  "source_url": "https://www.chicago.gov/dam/city/depts/cfd/general/PDFs/HistoryOfTheChicagoFireDepartment_1.pdf",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2011-08-15",
+  "label": "Boxes stay in New York",
+  "detail": "The federal court denies New York's motion to vacate the injunction that keeps its roughly 15,000 boxes in service.",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-05-01",
+  "label": "Manchester's final rounds",
+  "detail": "Manchester, New Hampshire retires its 154-year-old Gamewell system after a last signal from Box 4647.",
+  "source_url": "https://www.firerescue1.com/911-and-dispatch/fire-box-4647-final-rounds-n-h-fd-retires-154-year-old-fire-alarm-box-system-after-final-call",
+  "era": "2000-now"
+ }
+]

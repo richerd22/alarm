@@ -1,0 +1,402 @@
+[
+ {
+  "country": "United Kingdom",
+  "general": "999 or 112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "999 and 112 both reach the same service; the call handler asks which service is needed",
+  "source_url": "https://gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers"
+ },
+ {
+  "country": "Ireland",
+  "general": "112 or 999",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/getting-help"
+ },
+ {
+  "country": "United States",
+  "general": "911",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/usa/getting-help"
+ },
+ {
+  "country": "Canada",
+  "general": "911",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/canada/getting-help"
+ },
+ {
+  "country": "Mexico",
+  "general": "911",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/mexico/getting-help"
+ },
+ {
+  "country": "Brazil",
+  "general": "-",
+  "police": "190 or 911",
+  "fire": "193",
+  "ambulance": "192",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/brazil/getting-help"
+ },
+ {
+  "country": "Argentina",
+  "general": "-",
+  "police": "911 or 101",
+  "fire": "100",
+  "ambulance": "107",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/argentina/getting-help"
+ },
+ {
+  "country": "Chile",
+  "general": "-",
+  "police": "133",
+  "fire": "132",
+  "ambulance": "131",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/chile/getting-help"
+ },
+ {
+  "country": "Colombia",
+  "general": "-",
+  "police": "123",
+  "fire": "119",
+  "ambulance": "123",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/colombia/getting-help"
+ },
+ {
+  "country": "France",
+  "general": "112",
+  "police": "17",
+  "fire": "18",
+  "ambulance": "15",
+  "since": "",
+  "note": "114 is the number for deaf and hard of hearing callers (SMS, chat, video, fax)",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/france/getting-help"
+ },
+ {
+  "country": "Germany",
+  "general": "-",
+  "police": "110",
+  "fire": "112",
+  "ambulance": "112",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/germany/getting-help"
+ },
+ {
+  "country": "Italy",
+  "general": "-",
+  "police": "112",
+  "fire": "115",
+  "ambulance": "118",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/italy/getting-help"
+ },
+ {
+  "country": "Spain",
+  "general": "112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/spain/getting-help"
+ },
+ {
+  "country": "Netherlands",
+  "general": "112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/getting-help"
+ },
+ {
+  "country": "Norway",
+  "general": "-",
+  "police": "112",
+  "fire": "110",
+  "ambulance": "113",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/norway/getting-help"
+ },
+ {
+  "country": "Switzerland",
+  "general": "112",
+  "police": "117",
+  "fire": "118",
+  "ambulance": "144",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/switzerland/getting-help"
+ },
+ {
+  "country": "Poland",
+  "general": "-",
+  "police": "997",
+  "fire": "998",
+  "ambulance": "999",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/poland/getting-help"
+ },
+ {
+  "country": "Turkey",
+  "general": "112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/getting-help"
+ },
+ {
+  "country": "Russia",
+  "general": "112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/russia/getting-help"
+ },
+ {
+  "country": "Israel",
+  "general": "-",
+  "police": "100",
+  "fire": "102",
+  "ambulance": "101",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/israel/getting-help"
+ },
+ {
+  "country": "Egypt",
+  "general": "-",
+  "police": "122",
+  "fire": "180",
+  "ambulance": "123",
+  "since": "",
+  "note": "Tourist police: 126",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/egypt/getting-help"
+ },
+ {
+  "country": "South Africa",
+  "general": "112 (from mobiles)",
+  "police": "10111",
+  "fire": "10177",
+  "ambulance": "10177",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help"
+ },
+ {
+  "country": "Kenya",
+  "general": "999",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/kenya/getting-help"
+ },
+ {
+  "country": "Nigeria",
+  "general": "112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/nigeria/getting-help"
+ },
+ {
+  "country": "India",
+  "general": "112",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/india/getting-help"
+ },
+ {
+  "country": "Pakistan",
+  "general": "-",
+  "police": "15",
+  "fire": "1122",
+  "ambulance": "1122",
+  "since": "",
+  "note": "1122 covers ambulance and fire",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/pakistan/getting-help"
+ },
+ {
+  "country": "China",
+  "general": "-",
+  "police": "110",
+  "fire": "119",
+  "ambulance": "120",
+  "since": "",
+  "note": "Traffic police: 122",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/china/getting-help"
+ },
+ {
+  "country": "Japan",
+  "general": "-",
+  "police": "110",
+  "fire": "119",
+  "ambulance": "119",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/japan/getting-help"
+ },
+ {
+  "country": "South Korea",
+  "general": "-",
+  "police": "112",
+  "fire": "119",
+  "ambulance": "119",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/getting-help"
+ },
+ {
+  "country": "Hong Kong",
+  "general": "999",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/hong-kong/getting-help"
+ },
+ {
+  "country": "Singapore",
+  "general": "-",
+  "police": "999",
+  "fire": "995",
+  "ambulance": "995",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/singapore/getting-help"
+ },
+ {
+  "country": "Malaysia",
+  "general": "-",
+  "police": "999",
+  "fire": "994",
+  "ambulance": "999",
+  "since": "",
+  "note": "112 from a mobile reaches ambulance",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/malaysia/getting-help"
+ },
+ {
+  "country": "Thailand",
+  "general": "191",
+  "police": "191",
+  "fire": "199",
+  "ambulance": "1669",
+  "since": "",
+  "note": "Tourist police: 1155",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/getting-help"
+ },
+ {
+  "country": "Vietnam",
+  "general": "-",
+  "police": "113",
+  "fire": "114",
+  "ambulance": "115",
+  "since": "",
+  "note": "112 is national search and rescue",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help"
+ },
+ {
+  "country": "Indonesia",
+  "general": "-",
+  "police": "110",
+  "fire": "112",
+  "ambulance": "118",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/indonesia/getting-help"
+ },
+ {
+  "country": "Philippines",
+  "general": "911",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/philippines/getting-help"
+ },
+ {
+  "country": "United Arab Emirates",
+  "general": "-",
+  "police": "999",
+  "fire": "997",
+  "ambulance": "998",
+  "since": "",
+  "note": "",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/getting-help"
+ },
+ {
+  "country": "Saudi Arabia",
+  "general": "911",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "112 without a Saudi SIM card",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/getting-help"
+ },
+ {
+  "country": "Australia",
+  "general": "000",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "",
+  "note": "112 from a mobile reaches the same service; 106 for TTY users",
+  "source_url": "https://www.infrastructure.gov.au/triple-zero"
+ },
+ {
+  "country": "New Zealand",
+  "general": "111",
+  "police": "-",
+  "fire": "-",
+  "ambulance": "-",
+  "since": "1958",
+  "note": "Began as a trial in Masterton and Carterton in September 1958",
+  "source_url": "https://www.police.govt.nz/news/release/60-years-111"
+ }
+]

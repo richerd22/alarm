@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Box number",
+  "definition": "The number a street alarm box transmits to identify its location; in telegraph systems it contains no zeros because a gong cannot ring zero times.",
+  "section": "boxes",
+  "source_url": "https://www.ffam.org/early-american-fire-alarm-systems/"
+ },
+ {
+  "term": "Code wheel",
+  "definition": "The notched wheel inside a box whose teeth open and close the circuit to spell out the box number in pulses.",
+  "section": "boxes",
+  "source_url": "https://patents.google.com/patent/US17355"
+ },
+ {
+  "term": "Rounds",
+  "definition": "Repetitions of a box number sent by one pull of a box; Boston's boxes send four.",
+  "section": "boxes",
+  "source_url": "https://bostonfirehistory.org/fire-alarm/hardware/"
+ },
+ {
+  "term": "Closed circuit (resting current)",
+  "definition": "A wiring scheme in which current flows constantly and the box signals by briefly breaking it, so a cut wire shows as a fault.",
+  "section": "boxes",
+  "source_url": "https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/Publikationen/chronik_der_berliner_feuerwehr_1851-2026.pdf"
+ },
+ {
+  "term": "Punch register",
+  "definition": "A central-office recorder that takes an incoming box signal and records on paper which box was pulled.",
+  "section": "boxes",
+  "source_url": "https://music.si.edu/object/nmah_890569"
+ },
+ {
+  "term": "Joker",
+  "definition": "Chicago's 1877 device that routed an alarm from a street box straight to the nearest station, opened the doors and rang the gong.",
+  "section": "dispatch",
+  "source_url": "https://www.chipublib.org/blogs/post/technology-that-changed-chicago-calling-911-1860-1877/"
+ },
+ {
+  "term": "Master box",
+  "definition": "A city alarm box wired to a private building's fire alarm system so the building's alarm reports straight to the city.",
+  "section": "boxes",
+  "source_url": "https://www.cambridgema.gov/iwantto/applyforafirealarmmasterboxconnection"
+ },
+ {
+  "term": "BARS",
+  "definition": "Box Alarm Reporting System: New York's mechanical pull boxes that send a coded alarm to the fire department only.",
+  "section": "boxes",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf"
+ },
+ {
+  "term": "ERS",
+  "definition": "Emergency Reporting System: New York's two-button voice boxes, red for fire and blue for police.",
+  "section": "boxes",
+  "source_url": "https://ccrjustice.org/files/Civic_Assn_of_Deaf_opinion_8-15-11.pdf"
+ },
+ {
+  "term": "Non-interfering box",
+  "definition": "A box that holds its signal while another is on the line, retries at the end of each round and gives up after a set count.",
+  "section": "boxes",
+  "source_url": "https://patents.google.com/patent/US1244587"
+ },
+ {
+  "term": "Running card",
+  "definition": "A prewritten list of the companies due at a location for the first alarm and each extra alarm; also box card or run card.",
+  "section": "dispatch",
+  "source_url": "https://www.fireengineering.com/firefighting/preplanning-your-response-it-s-in-the-cards/"
+ },
+ {
+  "term": "Line box",
+  "definition": "A running-card response for an address on the border between two communities.",
+  "section": "dispatch",
+  "source_url": "https://www.fireengineering.com/firefighting/preplanning-your-response-it-s-in-the-cards/"
+ },
+ {
+  "term": "Area box number",
+  "definition": "A number assigned to a geographic patch of coverage and used to alert companies, as in BOX 41-A.",
+  "section": "dispatch",
+  "source_url": "https://clearfieldcountypa.gov/DocumentCenter/View/570/709-Box-Alarm-System-PDF"
+ },
+ {
+  "term": "All-hands",
+  "definition": "FDNY signal for a working fire using the full first assignment, the step below a second alarm.",
+  "section": "dispatch",
+  "source_url": "https://www.slate.com/articles/news_and_politics/explainer/2006/05/how_big_is_a_10alarm_fire.html"
+ },
+ {
+  "term": "Extra alarm",
+  "definition": "Chicago's term for an incident commander's request for more personnel and apparatus, graded 2-11, 3-11 and up.",
+  "section": "dispatch",
+  "source_url": "https://www.chicago.gov/city/en/depts/cfd/supp_info/cfd_definitions.html"
+ },
+ {
+  "term": "Make pumps",
+  "definition": "London Fire Brigade assistance message asking for a total number of fire engines, as in make pumps eight.",
+  "section": "dispatch",
+  "source_url": "https://www.london-fire.gov.uk/media/crxjq4gu/foi-response-foia84401.pdf"
+ },
+ {
+  "term": "Alarm processing time",
+  "definition": "Time from answering an alarm to beginning notification of responders; NFPA 1221 set 64 seconds for 90 percent.",
+  "section": "dispatch",
+  "source_url": "https://www.iaedjournal.org/link-fire-chain"
+ },
+ {
+  "term": "Tone-out",
+  "definition": "Audio alert tones a dispatcher sends to wake a specific station or apparatus before the voice message.",
+  "section": "dispatch",
+  "source_url": "https://www.providenceri.gov/wp-content/uploads/2026/03/PVD26-31-IT-RFP-Vocal-Fire-Alarm-System-FY2027-MT-52617.pdf"
+ },
+ {
+  "term": "PSAC",
+  "definition": "Public Safety Answering Center: one of New York's two consolidated emergency call and dispatch centers.",
+  "section": "dispatch",
+  "source_url": "https://s-media.nyc.gov/agencies/lpc/lp/2668.pdf"
+ }
+]
