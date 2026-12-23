@@ -2,7 +2,7 @@
 
 > An independent, cited field guide to how cities and countries raise the alarm: night watchmen and bells, the 1852 fire alarm telegraph, street boxes and dispatch, outdoor warning sirens and test days, emergency broadcasts, 999, 911 and 112, phone alerts, false alarms and what comes next.
 
-Independent cited field guide, 23,394 words, 254 sources, updated December 2026. Independent. Not affiliated with any government, agency, fire department or company. General information. In an emergency, call your local emergency number. General information, not legal advice.
+Independent cited field guide, 23,394 words, 254 sources, updated December 2026. Independent. Not affiliated with any government, agency, fire department or company. General information, not legal advice. In an emergency, call your local emergency number.
 
 ## Sections
 - [How an alarm becomes a response](https://alarm.cold.fyi/basics/): An alarm is a relay race: someone or something notices trouble, reports it, a person or a rule decides whether it is real, and a dispatcher sends the right crews. The same word covers the warning, the call for help and the size of the response, which is why "a three-alarm fire" means more trucks in one city than in another. Street boxes, building alarms and mass warnings to whole regions are three different routes into the same chain.
