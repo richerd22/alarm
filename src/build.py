@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -426,7 +427,7 @@ def hub():
 <p class="dek">A red box on a pole, a siren on a roof, three digits on a phone, a buzz in every pocket at once. How cities raise the alarm: night watchmen and church bells, the 1852 fire alarm telegraph, street boxes and the dispatch room, Cold War sirens, emergency broadcasts, 999, 911 and 112, phone alerts, false alarms and what comes next.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/codes/">Emergency numbers</a><a href="/tests/">Siren tests</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
