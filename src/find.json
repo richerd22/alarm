@@ -1,0 +1,103 @@
+{
+ "name": "The Alarm",
+ "titles": {
+  "broadcast": "Emergency broadcasts: CONELRAD, EBS and the EAS tones",
+  "boxes": "Street fire alarm boxes: how they work and who has them",
+  "dispatch": "Inside a fire dispatch center: running cards, tone-outs",
+  "false": "False alarms and failures, from toast to Hawaii",
+  "history": "The fire alarm telegraph: Boston 1852, Gamewell, Chicago",
+  "next": "What comes after 911: NG911, satellite SOS, sirens",
+  "numbers": "Why 911, 999 and 112: emergency numbers explained",
+  "phones": "Why your phone makes that noise: emergency alerts",
+  "sirens": "Tornado, tsunami and civil defense sirens, explained"
+ },
+ "noticed": [
+  [
+   "Every phone in the room went off",
+   "/phones/#why-did-every-phone-in-the-room-go-off-at-the-same-time"
+  ],
+  [
+   "There's a red box on the corner",
+   "/boxes/#how-does-a-street-fire-alarm-box-work"
+  ],
+  [
+   "It's a three-alarm fire",
+   "/basics/#what-does-a-three-alarm-fire-mean"
+  ],
+  [
+   "The siren goes off every month",
+   "/sirens/#when-are-sirens-tested-around-the-world"
+  ],
+  [
+   "That screech before the alert",
+   "/broadcast/#what-are-those-screeching-tones-at-the-start-of-an-alert"
+  ],
+  [
+   "Hawaii thought it was over",
+   "/false/#what-happened-with-the-hawaii-missile-alert-in-2018"
+  ],
+  [
+   "I can't hear the siren inside",
+   "/sirens/#how-did-tornado-sirens-start-and-why-can-t-you-hear-them-indoors"
+  ],
+  [
+   "Why 999?",
+   "/numbers/#why-is-the-uk-emergency-number-999"
+  ],
+  [
+   "Can I text them?",
+   "/numbers/#can-you-text-911-999-or-112"
+  ],
+  [
+   "I want to turn it off",
+   "/phones/#can-you-turn-off-emergency-alerts"
+  ],
+  [
+   "Somebody burned toast again",
+   "/false/#what-sets-off-a-false-fire-alarm"
+  ],
+  [
+   "It wails, then it stays flat",
+   "/sirens/#what-is-the-difference-between-a-steady-siren-and-a-wailing-siren"
+  ]
+ ],
+ "headings": {
+  "numbers": {
+   "what-happens-after-you-dial": "What happens after you dial 911?"
+  },
+  "next": {
+   "what-questions-are-still-open": "What is still unsettled about future alarms?"
+  }
+ },
+ "also": {
+  "boxes": {
+   "how-does-a-street-fire-alarm-box-work": "red box street corner boston gamewell"
+  }
+ },
+ "nextdoor": {
+  "phones": [
+   {
+    "at": "why-did-every-phone-in-the-room-go-off-at-the-same-time",
+    "name": "The Airwaves",
+    "url": "https://airwaves.cold.fyi/public-safety/#why-did-every-phone-in-the-room-go-off-at-once",
+    "text": "Why did every phone in the room go off at once?"
+   }
+  ],
+  "boxes": [
+   {
+    "at": "how-does-a-street-fire-alarm-box-work",
+    "name": "Street Code",
+    "url": "https://streetcode.cold.fyi/fire-hardware/#what-is-the-red-box-on-a-pole-with-a-number-on-it",
+    "text": "What is the red box on a pole with a number on it?"
+   }
+  ],
+  "sirens": [
+   {
+    "at": "when-are-sirens-tested-around-the-world",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/sirens/#what-are-outdoor-warning-sirens-and-why-do-they-test-them",
+    "text": "What are outdoor warning sirens, and why do they test them?"
+   }
+  ]
+ }
+}
